@@ -30,5 +30,5 @@ msgstr ""
 
 #. module: currency_rate_update_bcv
 #: model_terms:ir.ui.view,arch_db:currency_rate_update_bcv.res_currency_rate_update_wizard_form
-msgid "Se tomará la tasa de Hoy"
+msgid "The BCV provider only publishes today's official rate."
 msgstr ""
