@@ -116,7 +116,10 @@ class AccountMove(models.Model):
                         move.commercial_partner_id.id,
                     ),
                 ]
-            if self.search_count(domain):
+            # sudo: record rules (e.g. salesmen limited to their own
+            # documents) would hide the duplicate; the explicit company
+            # filter above keeps the check inside the issuer's company.
+            if self.sudo().search_count(domain):
                 raise ValidationError(
                     self.env._(
                         "The Control Number %s has already been "

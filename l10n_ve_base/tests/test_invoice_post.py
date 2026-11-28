@@ -1,8 +1,9 @@
 # Copyright 2026 Guillermo Montoya
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
+from odoo import Command
 from odoo.exceptions import UserError, ValidationError
-from odoo.tests import tagged
+from odoo.tests import new_test_user, tagged
 
 from odoo.addons.account.tests.common import AccountTestInvoicingCommon
 
@@ -105,6 +106,43 @@ class TestInvoicePost(L10nVeSetupMixin, AccountTestInvoicingCommon):
             create("out_refund", "00-00000601")
         refund = create("out_refund", "00-00000602")
         self.assertEqual(refund.nro_ctrl, "00-00000602")
+
+    def test_control_number_unique_despite_record_rules(self):
+        # A user limited to his own documents (as the sale module does for
+        # salesmen) must not slip a duplicate past records he cannot read.
+        customer = self._create_ve_partner("Cliente Fiscal", "V123456781")
+        # Global rule: group rules would be OR-ed with any other group rule
+        # on account.move and might not restrict anything.
+        self.env["ir.rule"].create(
+            {
+                "name": "VE test: own customer documents only",
+                "model_id": self.env["ir.model"]._get_id("account.move"),
+                "domain_force": "[('invoice_user_id', '=', user.id)]",
+            }
+        )
+        user = new_test_user(
+            self.env,
+            login="ve_own_docs_user",
+            groups="base.group_user,account.group_account_invoice",
+            company_id=self.company.id,
+            company_ids=[Command.set(self.company.ids)],
+        )
+        vals = {
+            "partner_id": customer.id,
+            "invoice_date": "2025-09-01",
+            "invoice_line_ids": [
+                Command.create({"name": "Servicio", "quantity": 1, "price_unit": 1})
+            ],
+        }
+        first = self.env["account.move"].create(
+            dict(vals, move_type="out_invoice", nro_ctrl="00-00000801")
+        )
+        Move = self.env["account.move"].with_user(user)
+        self.assertFalse(Move.search_count([("id", "=", first.id)]))
+        with self.assertRaises(ValidationError):
+            Move.create(dict(vals, move_type="out_refund", nro_ctrl="00-00000801"))
+        own = Move.create(dict(vals, move_type="out_refund", nro_ctrl="00-00000802"))
+        self.assertEqual(own.nro_ctrl, "00-00000802")
 
     def test_control_number_unique_per_supplier_across_documents(self):
         other = self._create_ve_partner("Otro Proveedor", "G200000007")
