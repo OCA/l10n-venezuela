@@ -56,6 +56,13 @@ class ResPartner(models.Model):
     )
 
     @api.model
+    def _commercial_fields(self):
+        return super()._commercial_fields() + [
+            "taxpayer_type",
+            "l10n_ve_tax_residence",
+        ]
+
+    @api.model
     def _l10n_ve_rif_kind_from_vat(self, vat):
         """Return the first letter of the RIF, if it is a known kind."""
         vat = (vat or "").strip()

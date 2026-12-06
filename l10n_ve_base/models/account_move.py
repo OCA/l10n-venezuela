@@ -46,6 +46,7 @@ class AccountMove(models.Model):
         string="On Behalf of Third Party",
         copy=False,
         ondelete="restrict",
+        check_company=True,
     )
     l10n_ve_journal_emission_medium = fields.Selection(
         related="journal_id.l10n_ve_emission_medium",

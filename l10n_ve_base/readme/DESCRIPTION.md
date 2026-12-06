@@ -14,12 +14,8 @@ Campos fiscales venezolanos mínimos y sus vistas:
   formularios y en la lista de contactos.
 - **País Venezuela**: etiqueta **RIF/CI**, moneda **VES** y código postal
   opcional.
-- **Plan de cuentas VEN-NIF** (`ve_ven_nif`): cuentas, grupos, posiciones
-  fiscales de Puerto Libre y Exportación, e IVA 0 %, 8 %, 16 % y 31 %.
-  Incluye el grupo **Exento** separado del grupo **IVA 0 %**.
-  Es un plan adaptado a **VEN-NIF PYME**; no es un catálogo oficial de la
-  FCCPV. Incluye ajuste por inflación, impuesto diferido, deterioro de
-  inventarios y provisiones.
+
+El plan de cuentas VEN-NIF está en el módulo `l10n_ve_vennif_chart`.
 
 Las vistas solo filtran por país y tipo de documento. La naturaleza se deriva
 del RIF y el tipo de persona combina la naturaleza con la residencia fiscal

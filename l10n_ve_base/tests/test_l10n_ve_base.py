@@ -1,3 +1,4 @@
+from odoo.exceptions import UserError
 from odoo.tests import Form, TransactionCase, tagged
 
 
@@ -100,6 +101,36 @@ class TestL10nVeBase(TransactionCase):
             l10n_ve_tax_residence="resident",
         )
         self.assertEqual(partner.l10n_ve_person_type, "pjd")
+
+    def test_commercial_fields_propagate_to_contacts(self):
+        parent = self._create_partner(
+            is_company=True,
+            country_id=self.ve.id,
+            vat="J123456789",
+            taxpayer_type="special",
+            l10n_ve_tax_residence="resident",
+        )
+        child = self._create_partner(parent_id=parent.id, type="invoice")
+        self.assertEqual(child.taxpayer_type, "special")
+        self.assertEqual(child.l10n_ve_tax_residence, "resident")
+
+    def test_third_party_partner_is_company_checked(self):
+        other_company = self.env["res.company"].create(
+            {
+                "name": "Otra compañía",
+                "country_id": self.ve.id,
+            }
+        )
+        partner = self._create_partner(company_id=self.env.company.id)
+        move = self.env["account.move"].new(
+            {
+                "move_type": "out_invoice",
+                "company_id": other_company.id,
+                "l10n_ve_third_party_partner_id": partner.id,
+            }
+        )
+        with self.assertRaises(UserError):
+            move._check_company()
 
     def test_venezuela_country_configuration(self):
         ve = self.env.ref("base.ve")
