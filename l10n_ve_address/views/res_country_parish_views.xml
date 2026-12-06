@@ -7,6 +7,8 @@
             <list string="Parishes">
                 <field name="name" />
                 <field name="code" />
+                <field name="l10n_ve_cne_code" optional="hide" />
+                <field name="l10n_ve_ine_code" optional="hide" />
                 <field name="municipality_id" />
             </list>
         </field>
@@ -22,6 +24,8 @@
                     <group>
                         <field name="name" />
                         <field name="code" />
+                        <field name="l10n_ve_cne_code" />
+                        <field name="l10n_ve_ine_code" />
                         <field name="municipality_id" />
                     </group>
                 </sheet>
