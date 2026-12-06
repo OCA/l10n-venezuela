@@ -93,6 +93,11 @@ class TestResCurrencyRateProviderBCV(AccountTestInvoicingCommon):
         self.assertAlmostEqual(content[today.isoformat()]["USD"], 1.0 / 36.50)
         self.assertAlmostEqual(content[today.isoformat()]["EUR"], 1.0 / 40.00)
 
+    def test_base_currency_rate_is_one(self):
+        today = datetime.now(CARACAS_TZ).date()
+        content = self.provider._obtain_rates("VES", ["VES"], today, today)
+        self.assertAlmostEqual(content[today.isoformat()]["VES"], 1.0)
+
     def test_update_creates_rates(self):
         today = datetime.now(CARACAS_TZ).date()
         self.provider._update(today, today)
