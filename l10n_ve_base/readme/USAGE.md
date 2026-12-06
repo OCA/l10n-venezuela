@@ -28,6 +28,4 @@ el diario usa contingencia o máquina fiscal, y es obligatorio con los medios
 que no lo asignan automáticamente. La fecha del documento y el contacto por
 cuenta de terceros dejan de ser editables al confirmar la factura. En facturas
 de proveedor el contacto por cuenta de terceros se muestra siempre en
-borrador; al confirmar, solo queda visible si tiene un tercero asignado. Con
-`l10n_ve_seniat` instalado, el número de control además se muestra según el
-talonario del diario.
+borrador; al confirmar, solo queda visible si tiene un tercero asignado.

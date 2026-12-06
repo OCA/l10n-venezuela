@@ -59,9 +59,8 @@ Campos fiscales venezolanos mínimos y sus vistas:
 
 Las vistas solo filtran por país y tipo de documento. La naturaleza se
 deriva del RIF y el tipo de persona combina la naturaleza con la
-residencia fiscal seleccionada; las validaciones fiscales, las reglas de
-visibilidad por medio de emisión y los reportes están en
-``l10n_ve_seniat``, que depende de este módulo.
+residencia fiscal seleccionada. Este módulo no incluye validaciones
+fiscales ni reportes.
 
 **Table of contents**
 
@@ -72,9 +71,8 @@ Use Cases / Context
 ===================
 
 Otros módulos necesitan leer o guardar los datos fiscales venezolanos de
-una factura, un grupo de impuestos o un contacto sin cargar todas las
-reglas de ``l10n_ve_seniat``. Este módulo reúne solo esos campos para
-que puedan depender de algo pequeño y estable.
+una factura, un grupo de impuestos o un contacto. Este módulo reúne solo
+esos campos para que puedan depender de algo pequeño y estable.
 
 Usage
 =====
@@ -112,8 +110,6 @@ automáticamente. La fecha del documento y el contacto por cuenta de
 terceros dejan de ser editables al confirmar la factura. En facturas de
 proveedor el contacto por cuenta de terceros se muestra siempre en
 borrador; al confirmar, solo queda visible si tiene un tercero asignado.
-Con ``l10n_ve_seniat`` instalado, el número de control además se muestra
-según el talonario del diario.
 
 Bug Tracker
 ===========

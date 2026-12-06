@@ -402,9 +402,8 @@ de inventarios y provisiones.</li>
 </ul>
 <p>Las vistas solo filtran por país y tipo de documento. La naturaleza se
 deriva del RIF y el tipo de persona combina la naturaleza con la
-residencia fiscal seleccionada; las validaciones fiscales, las reglas de
-visibilidad por medio de emisión y los reportes están en
-<tt class="docutils literal">l10n_ve_seniat</tt>, que depende de este módulo.</p>
+residencia fiscal seleccionada. Este módulo no incluye validaciones
+fiscales ni reportes.</p>
 <p><strong>Table of contents</strong></p>
 <div class="contents local topic" id="contents">
 <ul class="simple">
@@ -422,9 +421,8 @@ visibilidad por medio de emisión y los reportes están en
 <div class="section" id="use-cases-context">
 <h2><a class="toc-backref" href="#toc-entry-1">Use Cases / Context</a></h2>
 <p>Otros módulos necesitan leer o guardar los datos fiscales venezolanos de
-una factura, un grupo de impuestos o un contacto sin cargar todas las
-reglas de <tt class="docutils literal">l10n_ve_seniat</tt>. Este módulo reúne solo esos campos para
-que puedan depender de algo pequeño y estable.</p>
+una factura, un grupo de impuestos o un contacto. Este módulo reúne solo
+esos campos para que puedan depender de algo pequeño y estable.</p>
 </div>
 <div class="section" id="usage">
 <h2><a class="toc-backref" href="#toc-entry-2">Usage</a></h2>
@@ -460,9 +458,7 @@ fiscal, y es obligatorio con los medios que no lo asignan
 automáticamente. La fecha del documento y el contacto por cuenta de
 terceros dejan de ser editables al confirmar la factura. En facturas de
 proveedor el contacto por cuenta de terceros se muestra siempre en
-borrador; al confirmar, solo queda visible si tiene un tercero asignado.
-Con <tt class="docutils literal">l10n_ve_seniat</tt> instalado, el número de control además se muestra
-según el talonario del diario.</p>
+borrador; al confirmar, solo queda visible si tiene un tercero asignado.</p>
 </div>
 <div class="section" id="bug-tracker">
 <h2><a class="toc-backref" href="#toc-entry-3">Bug Tracker</a></h2>

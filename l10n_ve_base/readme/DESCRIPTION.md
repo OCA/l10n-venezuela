@@ -23,6 +23,4 @@ Campos fiscales venezolanos mínimos y sus vistas:
 
 Las vistas solo filtran por país y tipo de documento. La naturaleza se deriva
 del RIF y el tipo de persona combina la naturaleza con la residencia fiscal
-seleccionada; las validaciones fiscales, las reglas de visibilidad por medio
-de emisión y los reportes están en `l10n_ve_seniat`, que depende de este
-módulo.
+seleccionada. Este módulo no incluye validaciones fiscales ni reportes.
