@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_company_form" model="ir.ui.view">
+        <field name="name">res.company.form.l10n.ve.base</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form" />
+        <field name="priority">10</field>
+        <field name="arch" type="xml">
+            <field name="vat" position="after">
+                <field name="taxpayer_type" />
+                <field name="l10n_ve_tax_residence" />
+                <field name="l10n_ve_person_nature" readonly="1" />
+                <field name="l10n_ve_person_type" readonly="1" />
+            </field>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,337 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_ve_base
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 04:56+0000\n"
+"PO-Revision-Date: 2026-06-14 02:07+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_VE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_tax_group__l10n_ve_aliquot_type__extend
+msgid "A - Extended"
+msgstr "A - Extendida"
+
+#. module: l10n_ve_base
+#: model:ir.model,name:l10n_ve_base.model_res_company
+msgid "Companies"
+msgstr "Compañías"
+
+#. module: l10n_ve_base
+#: model:ir.model,name:l10n_ve_base.model_res_partner
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_journal__l10n_ve_emission_medium__contingency
+msgid "Contingency"
+msgstr "Contingencia"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_account_bank_statement_line__l10n_ve_journal_emission_medium
+#: model:ir.model.fields,help:l10n_ve_base.field_account_journal__l10n_ve_emission_medium
+#: model:ir.model.fields,help:l10n_ve_base.field_account_move__l10n_ve_journal_emission_medium
+msgid ""
+"Contingency: does not use the book; the control number is entered on the "
+"invoice before posting. Fiscal machine and digital invoicing: they do not "
+"generate the book correlative automatically either; the control number must "
+"be entered manually before posting."
+msgstr ""
+"Contingencia: no usa el talonario; el N° de control se indica en la factura "
+"antes de confirmar. Máquina fiscal y facturación digital: tampoco generan "
+"correlativo automático del talonario; el N° de control debe consignarse "
+"manualmente antes de confirmar."
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_account_bank_statement_line__l10n_ve_invoice_date
+#: model:ir.model.fields,help:l10n_ve_base.field_account_move__l10n_ve_invoice_date
+msgid ""
+"Contingency: enter it before posting. Digital invoicing: synchronization "
+"date with the print shop. Fiscal machine: date the document was printed."
+msgstr ""
+"Contingencia: indíquela antes de confirmar. Facturación digital: fecha de "
+"sincronización con la imprenta. Máquina fiscal: fecha en que se imprimió el "
+"documento."
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_invoice_tree
+msgid "Control No."
+msgstr "N° Control"
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Control No.:"
+msgstr "N° Control:"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_control_number
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_control_number
+msgid "Control Number"
+msgstr "Número de control"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_journal__l10n_ve_emission_medium__digital
+msgid "Digital invoicing"
+msgstr "Facturación digital"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_journal__display_name
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__display_name
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_tax_group__display_name
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_invoice_date
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_invoice_date
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_invoice_tree
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Document Date"
+msgstr "Fecha del documento"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_tax_group__l10n_ve_aliquot_type__exempt
+msgid "E - Exempt"
+msgstr "E - Exento"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_journal__l10n_ve_emission_medium
+msgid "Emission Medium"
+msgstr "Medio de emisión"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_journal_emission_medium
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_journal_emission_medium
+msgid "Emission Medium (Journal)"
+msgstr "Medio de emisión (diario)"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_invoice_number
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_invoice_number
+msgid "Fiscal Invoice Number"
+msgstr "Número de factura fiscal"
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Fiscal Machine"
+msgstr "Máquina fiscal"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_serial_number
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_serial_number
+msgid "Fiscal Machine Serial"
+msgstr "Serial de máquina fiscal"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_journal__l10n_ve_emission_medium__fiscal_machine
+msgid "Fiscal machine"
+msgstr "Máquina fiscal"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__taxpayer_type__formal
+msgid "Formal"
+msgstr "Formal"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_tax_group__l10n_ve_aliquot_type__general
+msgid "G - General"
+msgstr "G - General"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_journal__id
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__id
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_tax_group__id
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_invoice_tree
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Invoice No."
+msgstr "N° Factura"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_account_bank_statement_line__l10n_ve_invoice_number
+#: model:ir.model.fields,help:l10n_ve_base.field_account_move__l10n_ve_invoice_number
+msgid "Invoice number from the fiscal machine"
+msgstr "Número de factura de la máquina fiscal"
+
+#. module: l10n_ve_base
+#: model:ir.model,name:l10n_ve_base.model_account_journal
+msgid "Journal"
+msgstr "Diario"
+
+#. module: l10n_ve_base
+#: model:ir.model,name:l10n_ve_base.model_account_move
+msgid "Journal Entry"
+msgstr "Asiento contable"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_person_type__pjd
+msgid "Legal - Domiciled"
+msgstr "PJ Domiciliada"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_person_type__pjnd
+msgid "Legal - Non-domiciled"
+msgstr "PJ No Domiciliada"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_person_nature__legal
+msgid "Legal Entity"
+msgstr "Persona Jurídica"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_person_type__pnnr
+msgid "Natural - Non-resident"
+msgstr "PN No Residente"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_person_type__pnr
+msgid "Natural - Resident"
+msgstr "PN Residente"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_person_nature__natural
+msgid "Natural Person"
+msgstr "Persona Natural"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_tax_residence__non_resident
+msgid "Non-resident / Non-domiciled"
+msgstr "No residente / No domiciliado"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_third_party_partner_id
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_third_party_partner_id
+msgid "On Behalf of Third Party"
+msgstr "Por cuenta de Terceros"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__taxpayer_type__ordinary
+msgid "Ordinary"
+msgstr "Ordinario"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_company__l10n_ve_person_nature
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_partner__l10n_ve_person_nature
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_users__l10n_ve_person_nature
+msgid "Person Nature"
+msgstr "Naturaleza"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_company__l10n_ve_person_type
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_partner__l10n_ve_person_type
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_users__l10n_ve_person_type
+msgid "Person Type"
+msgstr "Tipo de Persona"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__account_tax_group__l10n_ve_aliquot_type__reduced
+msgid "R - Reduced"
+msgstr "R - Reducido"
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_invoice_tree
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Report Z"
+msgstr "Reporte Z"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_report_z
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_report_z
+msgid "Report Z Number"
+msgstr "Número de Reporte Z"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_account_bank_statement_line__l10n_ve_report_z
+#: model:ir.model.fields,help:l10n_ve_base.field_account_move__l10n_ve_report_z
+msgid "Report Z number from the fiscal machine"
+msgstr "Reportar número Z de la máquina fiscal"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_res_company__l10n_ve_tax_residence
+#: model:ir.model.fields,help:l10n_ve_base.field_res_partner__l10n_ve_tax_residence
+#: model:ir.model.fields,help:l10n_ve_base.field_res_users__l10n_ve_tax_residence
+msgid ""
+"Residence (natural persons) or domicile (legal entities) of the contact for "
+"Venezuelan taxes."
+msgstr ""
+"Residencia (personas naturales) o domicilio (personas jurídicas) del "
+"contacto frente a impuestos venezolanos."
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__l10n_ve_tax_residence__resident
+msgid "Resident / Domiciled"
+msgstr "Residente / Domiciliado"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_tax_group__l10n_ve_aliquot_type
+msgid "SENIAT Rate Type"
+msgstr "Alícuota SENIAT"
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Search name or VAT (leave empty if no third party)"
+msgstr "Buscar nombre o RIF (dejar vacío si no hay tercero)"
+
+#. module: l10n_ve_base
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_invoice_tree
+#: model_terms:ir.ui.view,arch_db:l10n_ve_base.view_move_form
+msgid "Serial"
+msgstr "Serial"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_account_bank_statement_line__l10n_ve_serial_number
+#: model:ir.model.fields,help:l10n_ve_base.field_account_move__l10n_ve_serial_number
+msgid "Serial number of the fiscal machine"
+msgstr "Número de serie de la máquina fiscal."
+
+#. module: l10n_ve_base
+#: model:ir.model.fields.selection,name:l10n_ve_base.selection__res_partner__taxpayer_type__special
+msgid "Special"
+msgstr "Especial"
+
+#. module: l10n_ve_base
+#: model:ir.model,name:l10n_ve_base.model_account_tax_group
+msgid "Tax Group"
+msgstr "Grupo de impuestos"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_company__l10n_ve_tax_residence
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_partner__l10n_ve_tax_residence
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_users__l10n_ve_tax_residence
+msgid "Tax Residence"
+msgstr "Residencia Fiscal"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_company__taxpayer_type
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_partner__taxpayer_type
+#: model:ir.model.fields,field_description:l10n_ve_base.field_res_users__taxpayer_type
+msgid "Taxpayer Type"
+msgstr "Tipo de contribuyente"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,field_description:l10n_ve_base.field_account_journal__l10n_ve_third_party_invoicing
+msgid "Third-Party Invoicing"
+msgstr "Facturación por cuenta de terceros"
+
+#. module: l10n_ve_base
+#: model:ir.model.fields,help:l10n_ve_base.field_account_journal__l10n_ve_third_party_invoicing
+msgid "Allow issuing invoices on behalf of third parties from this journal."
+msgstr "Permite emitir facturas por cuenta de terceros desde este diario."
+
+
