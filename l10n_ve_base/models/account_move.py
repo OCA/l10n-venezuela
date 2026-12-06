@@ -41,17 +41,6 @@ class AccountMove(models.Model):
         tracking=True,
         help="Report Z number from the fiscal machine",
     )
-    l10n_ve_on_behalf_of_third_party = fields.Boolean(
-        string="Third-Party Indicator",
-        compute="_compute_l10n_ve_on_behalf_of_third_party",
-        store=True,
-        copy=False,
-        help=(
-            "True if there is a contact in On Behalf of Third Party on customer "
-            "invoices. According to Art. 11 PA00071, those transactions must be "
-            "identified as third-party operations."
-        ),
-    )
     l10n_ve_third_party_partner_id = fields.Many2one(
         "res.partner",
         string="On Behalf of Third Party",
@@ -63,27 +52,6 @@ class AccountMove(models.Model):
         string="Emission Medium (Journal)",
         readonly=True,
     )
-    l10n_ve_journal_third_party_invoicing = fields.Boolean(
-        related="journal_id.l10n_ve_third_party_invoicing",
-        string="Third-Party Invoicing (Journal)",
-        readonly=True,
-    )
-
-    @api.depends("l10n_ve_third_party_partner_id", "move_type")
-    def _compute_l10n_ve_on_behalf_of_third_party(self):
-        """Marca documentos emitidos por cuenta de terceros.
-
-        Notes
-        -----
-        Art. 10 Decreto con Rango, Valor y Fuerza de Ley del IVA.
-        Art. 11 y Art. 32 PA SNAT/2011/0071: operaciones por cuenta de terceros.
-        """
-
-        for move in self:
-            move.l10n_ve_on_behalf_of_third_party = bool(
-                move.l10n_ve_third_party_partner_id
-                and move.move_type in ("out_invoice", "out_refund")
-            )
 
     @api.model_create_multi
     def create(self, vals_list):

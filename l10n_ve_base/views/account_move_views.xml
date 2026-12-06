@@ -24,32 +24,31 @@
             </xpath>
             <xpath expr="//field[@name='country_code']" position="after">
                 <field name="l10n_ve_journal_emission_medium" invisible="1" />
-                <field name="l10n_ve_journal_third_party_invoicing" invisible="1" />
             </xpath>
             <xpath expr="//group[@id='header_left_group']/*[1]" position="before">
                 <label
                     for="l10n_ve_control_number"
                     class="text-danger"
-                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and not l10n_ve_control_number and (not l10n_ve_journal_emission_medium or (l10n_ve_journal_emission_medium == 'fiscal_machine' and not l10n_ve_on_behalf_of_third_party)))"
+                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and not l10n_ve_control_number and (not l10n_ve_journal_emission_medium or (l10n_ve_journal_emission_medium == 'fiscal_machine' and not l10n_ve_third_party_partner_id)))"
                 >Control No.:</label>
                 <field
                     class="text-danger"
                     name="l10n_ve_control_number"
                     placeholder="00-00000000-0"
                     nolabel="1"
-                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and not l10n_ve_control_number and (not l10n_ve_journal_emission_medium or (l10n_ve_journal_emission_medium == 'fiscal_machine' and not l10n_ve_on_behalf_of_third_party)))"
+                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and not l10n_ve_control_number and (not l10n_ve_journal_emission_medium or (l10n_ve_journal_emission_medium == 'fiscal_machine' and not l10n_ve_third_party_partner_id)))"
                     readonly="move_type in ('out_invoice', 'out_refund') and (state == 'posted' or not l10n_ve_journal_emission_medium or l10n_ve_journal_emission_medium == 'digital')"
-                    required="country_code == 'VE' and state == 'draft' and move_type in ('out_invoice', 'out_refund') and l10n_ve_journal_emission_medium and l10n_ve_journal_emission_medium != 'digital' and l10n_ve_journal_emission_medium != 'contingency' and (l10n_ve_journal_emission_medium != 'fiscal_machine' or l10n_ve_on_behalf_of_third_party)"
+                    required="country_code == 'VE' and state == 'draft' and move_type in ('out_invoice', 'out_refund') and l10n_ve_journal_emission_medium and l10n_ve_journal_emission_medium != 'digital' and l10n_ve_journal_emission_medium != 'contingency' and (l10n_ve_journal_emission_medium != 'fiscal_machine' or l10n_ve_third_party_partner_id)"
                 />
                 <label
                     for="l10n_ve_serial_number"
                     string="Fiscal Machine"
                     style="font-weight:bold;"
-                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund') or l10n_ve_journal_emission_medium != 'fiscal_machine' or l10n_ve_on_behalf_of_third_party"
+                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund') or l10n_ve_journal_emission_medium != 'fiscal_machine' or l10n_ve_third_party_partner_id"
                 />
                 <div
                     class="o_col"
-                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund') or l10n_ve_journal_emission_medium != 'fiscal_machine' or l10n_ve_on_behalf_of_third_party"
+                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund') or l10n_ve_journal_emission_medium != 'fiscal_machine' or l10n_ve_third_party_partner_id"
                 >
                     <field
                         name="l10n_ve_serial_number"
@@ -75,13 +74,12 @@
                 expr="//group[@id='header_left_group']/div[hasclass('o_col')][.//field[@name='partner_id'][@widget='res_partner_many2one']]"
                 position="after"
             >
-                <field name="l10n_ve_on_behalf_of_third_party" invisible="1" />
                 <!-- Vendor bills always show the field in draft; after
                      posting it is only shown when a third party is set. -->
                 <label
                     for="l10n_ve_third_party_partner_id"
                     style="font-weight:bold;"
-                    invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and country_code != 'VE') or (move_type in ('out_invoice', 'out_refund') and (l10n_ve_journal_emission_medium != 'digital' or not l10n_ve_journal_third_party_invoicing) and not l10n_ve_third_party_partner_id) or (state != 'draft' and not l10n_ve_third_party_partner_id)"
+                    invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and country_code != 'VE') or (move_type in ('out_invoice', 'out_refund') and (l10n_ve_journal_emission_medium != 'digital' or not journal_id.l10n_ve_third_party_invoicing) and not l10n_ve_third_party_partner_id) or (state != 'draft' and not l10n_ve_third_party_partner_id)"
                 />
                 <field
                     name="l10n_ve_third_party_partner_id"
@@ -96,7 +94,7 @@
                     options='{"no_quick_create": True, "no_create": False, "no_create_edit": False}'
                     placeholder="Search name or VAT (leave empty if no third party)"
                     readonly="state != 'draft'"
-                    invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and country_code != 'VE') or (move_type in ('out_invoice', 'out_refund') and (l10n_ve_journal_emission_medium != 'digital' or not l10n_ve_journal_third_party_invoicing) and not l10n_ve_third_party_partner_id) or (state != 'draft' and not l10n_ve_third_party_partner_id)"
+                    invisible="move_type not in ('out_invoice', 'out_refund', 'in_invoice', 'in_refund') or (move_type in ('out_invoice', 'out_refund') and country_code != 'VE') or (move_type in ('out_invoice', 'out_refund') and (l10n_ve_journal_emission_medium != 'digital' or not journal_id.l10n_ve_third_party_invoicing) and not l10n_ve_third_party_partner_id) or (state != 'draft' and not l10n_ve_third_party_partner_id)"
                 />
             </xpath>
         </field>

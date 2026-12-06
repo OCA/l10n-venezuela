@@ -36,8 +36,8 @@ Campos fiscales venezolanos mínimos y sus vistas:
 
 - **Facturas** (``account.move``): fecha y hora del documento, número de
   control, serial de máquina fiscal, número de factura fiscal, número de
-  reporte Z, contacto *por cuenta de terceros* y su indicador calculado.
-  Se muestran en el formulario y en la lista de facturas.
+  reporte Z y contacto *por cuenta de terceros*. Se muestran en el
+  formulario y en la lista de facturas.
 - **Grupos de impuestos** (``account.tax.group``): tipo de alícuota
   SENIAT (exento, general, reducida y adicional), en el formulario y en
   la lista.

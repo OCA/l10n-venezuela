@@ -325,12 +325,6 @@ msgid "Taxpayer Type"
 msgstr "Tipo de contribuyente"
 
 #. module: l10n_ve_base
-#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_on_behalf_of_third_party
-#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_on_behalf_of_third_party
-msgid "Third-Party Indicator"
-msgstr "Indicador por cuenta de terceros"
-
-#. module: l10n_ve_base
 #: model:ir.model.fields,field_description:l10n_ve_base.field_account_journal__l10n_ve_third_party_invoicing
 msgid "Third-Party Invoicing"
 msgstr "Facturación por cuenta de terceros"
@@ -340,20 +334,4 @@ msgstr "Facturación por cuenta de terceros"
 msgid "Allow issuing invoices on behalf of third parties from this journal."
 msgstr "Permite emitir facturas por cuenta de terceros desde este diario."
 
-#. module: l10n_ve_base
-#: model:ir.model.fields,field_description:l10n_ve_base.field_account_bank_statement_line__l10n_ve_journal_third_party_invoicing
-#: model:ir.model.fields,field_description:l10n_ve_base.field_account_move__l10n_ve_journal_third_party_invoicing
-msgid "Third-Party Invoicing (Journal)"
-msgstr "Facturación por cuenta de terceros (diario)"
 
-#. module: l10n_ve_base
-#: model:ir.model.fields,help:l10n_ve_base.field_account_bank_statement_line__l10n_ve_on_behalf_of_third_party
-#: model:ir.model.fields,help:l10n_ve_base.field_account_move__l10n_ve_on_behalf_of_third_party
-msgid ""
-"True if there is a contact in On Behalf of Third Party on customer invoices."
-" According to Art. 11 PA00071, those transactions must be identified as "
-"third-party operations."
-msgstr ""
-"Verdadero si hay un contacto en Por cuenta de Terceros en facturas de "
-"cliente. Según Art. 11 PA00071, esas operaciones deben identificarse como "
-"operaciones por cuenta de terceros."
