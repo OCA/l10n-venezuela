@@ -7,7 +7,6 @@
         <field name="arch" type="xml">
             <field name="code" position="after">
                 <field name="l10n_ve_cne_code" invisible="country_id.code != 'VE'" />
-                <field name="l10n_ve_ine_code" invisible="country_id.code != 'VE'" />
             </field>
         </field>
     </record>
@@ -19,7 +18,6 @@
         <field name="arch" type="xml">
             <field name="code" position="after">
                 <field name="l10n_ve_cne_code" invisible="country_id.code != 'VE'" />
-                <field name="l10n_ve_ine_code" invisible="country_id.code != 'VE'" />
             </field>
         </field>
     </record>

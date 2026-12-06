@@ -8,7 +8,6 @@
                 <field name="active" column_invisible="True" />
                 <field name="code" />
                 <field name="l10n_ve_cne_code" optional="hide" />
-                <field name="l10n_ve_ine_code" optional="hide" />
                 <field name="country_id" />
                 <field
                     name="state_id"
@@ -31,7 +30,6 @@
                         <field name="active" invisible="1" />
                         <field name="code" />
                         <field name="l10n_ve_cne_code" />
-                        <field name="l10n_ve_ine_code" />
                         <field name="country_id" />
                         <field
                             name="state_id"

@@ -16,12 +16,6 @@ class ResCountryMunicipality(models.Model):
         copy=False,
         help="Code assigned by the National Electoral Council (CNE).",
     )
-    l10n_ve_ine_code = fields.Char(
-        string="INE Code",
-        size=2,
-        copy=False,
-        help="Code assigned by the National Statistics Institute (INE).",
-    )
     active = fields.Boolean(default=True)
 
     @api.onchange("name")

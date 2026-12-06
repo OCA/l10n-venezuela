@@ -1,336 +1,336 @@
-id,code,country_id/id,name,state_id/id,l10n_ve_cne_code,l10n_ve_ine_code
-res_country_municipality_1,1,base.ve,Libertador,res_country_state_1,01,01
-res_country_municipality_100,100,base.ve,Antonio Díaz,res_country_state_10,03,01
-res_country_municipality_101,101,base.ve,Casacoima,res_country_state_10,04,02
-res_country_municipality_102,102,base.ve,Pedernales,res_country_state_10,02,03
-res_country_municipality_103,103,base.ve,Tucupita,res_country_state_10,01,04
-res_country_municipality_104,104,base.ve,Acosta,res_country_state_11,01,01
-res_country_municipality_105,105,base.ve,Bolívar,res_country_state_11,02,02
-res_country_municipality_106,106,base.ve,Buchivacoa,res_country_state_11,03,03
-res_country_municipality_107,107,base.ve,Cacique Manaure,res_country_state_11,21,04
-res_country_municipality_108,108,base.ve,Carirubana,res_country_state_11,04,05
-res_country_municipality_109,109,base.ve,Colina,res_country_state_11,05,06
-res_country_municipality_110,110,base.ve,Dabajuro,res_country_state_11,14,07
-res_country_municipality_111,111,base.ve,Democracia,res_country_state_11,06,08
-res_country_municipality_112,112,base.ve,Falcón,res_country_state_11,07,09
-res_country_municipality_113,113,base.ve,Federación,res_country_state_11,08,10
-res_country_municipality_114,114,base.ve,Jacura,res_country_state_11,20,11
-res_country_municipality_115,115,base.ve,Los Taques,res_country_state_11,16,12
-res_country_municipality_116,116,base.ve,Mauroa,res_country_state_11,09,13
-res_country_municipality_117,117,base.ve,Miranda,res_country_state_11,10,14
-res_country_municipality_118,118,base.ve,Monseñor Iturriza,res_country_state_11,15,15
-res_country_municipality_119,119,base.ve,Palma sola,res_country_state_11,22,16
-res_country_municipality_120,120,base.ve,Petit,res_country_state_11,11,17
-res_country_municipality_121,121,base.ve,Píritu,res_country_state_11,17,18
-res_country_municipality_122,122,base.ve,San Francisco,res_country_state_11,19,19
-res_country_municipality_123,123,base.ve,Silva,res_country_state_11,12,20
-res_country_municipality_124,124,base.ve,Sucre,res_country_state_11,23,21
-res_country_municipality_125,125,base.ve,Tocópero,res_country_state_11,25,22
-res_country_municipality_126,126,base.ve,Unión,res_country_state_11,18,23
-res_country_municipality_127,127,base.ve,Urumaco,res_country_state_11,24,24
-res_country_municipality_128,128,base.ve,Zamora,res_country_state_11,13,25
-res_country_municipality_129,129,base.ve,Camaguán,res_country_state_12,08,01
-res_country_municipality_130,130,base.ve,Chaguaramas,res_country_state_12,14,02
-res_country_municipality_131,131,base.ve,El Socorro,res_country_state_12,11,03
-res_country_municipality_132,132,base.ve,San Geronimo de Gayabal,res_country_state_12,15,04
-res_country_municipality_133,133,base.ve,Leonardo Infante,res_country_state_12,01,05
-res_country_municipality_134,134,base.ve,Las Mercades,res_country_state_12,10,06
-res_country_municipality_342,342,base.ve,Julian Mellado,res_country_state_12,02,07
-res_country_municipality_136,136,base.ve,Francisco de Miranda,res_country_state_12,03,08
-res_country_municipality_137,137,base.ve,Jose Tadeo Monagas,res_country_state_12,04,09
-res_country_municipality_138,138,base.ve,Ortiz,res_country_state_12,12,10
-res_country_municipality_139,139,base.ve,Jose Felix Ribas,res_country_state_12,05,11
-res_country_municipality_140,140,base.ve,Juan German Roscio,res_country_state_12,06,12
-res_country_municipality_141,141,base.ve,San Jose de Guaribe,res_country_state_12,09,13
-res_country_municipality_142,142,base.ve,Santa Maria de Ipire,res_country_state_12,13,14
-res_country_municipality_143,143,base.ve,Pedro Zaraza,res_country_state_12,07,15
-res_country_municipality_144,144,base.ve,Andres Eloy Blanco,res_country_state_13,08,01
-res_country_municipality_145,145,base.ve,Crespo,res_country_state_13,01,02
-res_country_municipality_146,146,base.ve,Iribarren,res_country_state_13,02,03
-res_country_municipality_147,147,base.ve,Jimenez,res_country_state_13,03,04
-res_country_municipality_148,148,base.ve,Moran,res_country_state_13,04,05
-res_country_municipality_149,149,base.ve,Palavecino,res_country_state_13,05,06
-res_country_municipality_150,150,base.ve,Simón Planas,res_country_state_13,09,07
-res_country_municipality_151,151,base.ve,Torres,res_country_state_13,06,08
-res_country_municipality_152,152,base.ve,Urdaneta,res_country_state_13,07,09
-res_country_municipality_153,153,base.ve,Alberto Adriani,res_country_state_14,01,01
-res_country_municipality_154,154,base.ve,Andres Bello,res_country_state_14,02,02
-res_country_municipality_155,155,base.ve,Antonio Pinto Salinas,res_country_state_14,11,03
-res_country_municipality_156,156,base.ve,Aricagua,res_country_state_14,22,04
-res_country_municipality_157,157,base.ve,Arzobispo Chacón,res_country_state_14,03,05
-res_country_municipality_158,158,base.ve,Campo Elías,res_country_state_14,04,06
-res_country_municipality_159,159,base.ve,Caracciolo Parra Olmedo,res_country_state_14,13,07
-res_country_municipality_160,160,base.ve,Cardenal Quintero,res_country_state_14,14,08
-res_country_municipality_161,161,base.ve,Guaraque,res_country_state_14,05,09
-res_country_municipality_162,162,base.ve,Julio César Salas,res_country_state_14,06,10
-res_country_municipality_163,163,base.ve,Justo Briceño,res_country_state_14,07,11
-res_country_municipality_164,164,base.ve,Libertador,res_country_state_14,08,12
-res_country_municipality_165,165,base.ve,Miranda,res_country_state_14,10,13
-res_country_municipality_166,166,base.ve,Obispo Ramos de Lora,res_country_state_14,12,14
-res_country_municipality_167,167,base.ve,Padre Noguera,res_country_state_14,21,15
-res_country_municipality_168,168,base.ve,Pueblo Llano,res_country_state_14,15,16
-res_country_municipality_169,169,base.ve,Rangel,res_country_state_14,16,17
-res_country_municipality_170,170,base.ve,Rivas Dávila,res_country_state_14,17,18
-res_country_municipality_171,171,base.ve,Santos Marquina,res_country_state_14,09,19
-res_country_municipality_172,172,base.ve,Sucre,res_country_state_14,18,20
-res_country_municipality_173,173,base.ve,Tovar,res_country_state_14,19,21
-res_country_municipality_174,174,base.ve,Tulio Febres Cordero,res_country_state_14,20,22
-res_country_municipality_175,175,base.ve,Zea,res_country_state_14,23,23
-res_country_municipality_176,176,base.ve,Acevedo,res_country_state_15,01,01
-res_country_municipality_177,177,base.ve,Andrés Bello,res_country_state_15,14,02
-res_country_municipality_178,178,base.ve,Baruta,res_country_state_15,16,03
-res_country_municipality_179,179,base.ve,Brión,res_country_state_15,02,04
-res_country_municipality_180,180,base.ve,Buroz,res_country_state_15,20,05
-res_country_municipality_181,181,base.ve,Carrizal,res_country_state_15,17,06
-res_country_municipality_182,182,base.ve,Chacao,res_country_state_15,18,07
-res_country_municipality_183,183,base.ve,Cristóbal Rojas,res_country_state_15,12,08
-res_country_municipality_184,184,base.ve,El Hatillo,res_country_state_15,19,09
-res_country_municipality_185,185,base.ve,Guaicaipuro,res_country_state_15,03,10
-res_country_municipality_186,186,base.ve,Independencia,res_country_state_15,04,11
-res_country_municipality_187,187,base.ve,Lander,res_country_state_15,05,12
-res_country_municipality_188,188,base.ve,Los Salias,res_country_state_15,13,13
-res_country_municipality_189,189,base.ve,Páez,res_country_state_15,06,14
-res_country_municipality_190,190,base.ve,Paz Castillo,res_country_state_15,07,15
-res_country_municipality_191,191,base.ve,Pedro Gual,res_country_state_15,21,16
-res_country_municipality_192,192,base.ve,Plaza,res_country_state_15,08,17
-res_country_municipality_193,193,base.ve,Simón Bolívar,res_country_state_15,15,18
-res_country_municipality_194,194,base.ve,Sucre,res_country_state_15,09,19
-res_country_municipality_195,195,base.ve,Urdaneta,res_country_state_15,10,20
-res_country_municipality_196,196,base.ve,Zamora,res_country_state_15,11,21
-res_country_municipality_197,197,base.ve,Acosta,res_country_state_16,01,01
-res_country_municipality_198,198,base.ve,Aguasay,res_country_state_16,11,02
-res_country_municipality_199,199,base.ve,Bolívar,res_country_state_16,02,03
-res_country_municipality_200,200,base.ve,Caripe,res_country_state_16,03,04
-res_country_municipality_201,201,base.ve,Cedeño,res_country_state_16,04,05
-res_country_municipality_202,202,base.ve,Ezequiel Zamora,res_country_state_16,05,06
-res_country_municipality_203,203,base.ve,Libertador,res_country_state_16,06,07
-res_country_municipality_204,204,base.ve,Maturín,res_country_state_16,07,08
-res_country_municipality_205,205,base.ve,Piar,res_country_state_16,08,09
-res_country_municipality_206,206,base.ve,Punceres,res_country_state_16,09,10
-res_country_municipality_207,207,base.ve,Santa Bárbara,res_country_state_16,12,11
-res_country_municipality_208,208,base.ve,Sotillo,res_country_state_16,10,12
-res_country_municipality_209,209,base.ve,Uracoa,res_country_state_16,13,13
-res_country_municipality_210,210,base.ve,Antolín del Campo,res_country_state_17,10,01
-res_country_municipality_211,211,base.ve,Arismendi,res_country_state_17,01,02
-res_country_municipality_212,212,base.ve,Díaz,res_country_state_17,02,03
-res_country_municipality_213,213,base.ve,García,res_country_state_17,11,04
-res_country_municipality_214,214,base.ve,Gómez,res_country_state_17,03,05
-res_country_municipality_215,215,base.ve,Maneiro,res_country_state_17,04,06
-res_country_municipality_216,216,base.ve,Marcano,res_country_state_17,05,07
-res_country_municipality_217,217,base.ve,Mariño,res_country_state_17,06,08
-res_country_municipality_218,218,base.ve,Península de Macanao,res_country_state_17,07,09
-res_country_municipality_219,219,base.ve,Tubores,res_country_state_17,09,10
-res_country_municipality_220,220,base.ve,Villalba,res_country_state_17,08,11
-res_country_municipality_221,221,base.ve,Agua Blanca,res_country_state_18,10,01
-res_country_municipality_222,222,base.ve,Araure,res_country_state_18,01,02
-res_country_municipality_223,223,base.ve,Esteller,res_country_state_18,02,03
-res_country_municipality_224,224,base.ve,Guanare,res_country_state_18,03,04
-res_country_municipality_225,225,base.ve,Guanarito,res_country_state_18,04,05
-res_country_municipality_226,226,base.ve,Monseñor José Vicente de Unda,res_country_state_18,09,06
-res_country_municipality_227,227,base.ve,Ospino,res_country_state_18,05,07
-res_country_municipality_228,228,base.ve,Páez,res_country_state_18,06,08
-res_country_municipality_229,229,base.ve,Papelón,res_country_state_18,11,09
-res_country_municipality_230,230,base.ve,San Genaro de Boconoíto,res_country_state_18,12,10
-res_country_municipality_231,231,base.ve,San Rafael de Onoto,res_country_state_18,13,11
-res_country_municipality_232,232,base.ve,Santa Rosalía,res_country_state_18,14,12
-res_country_municipality_233,233,base.ve,Sucre,res_country_state_18,07,13
-res_country_municipality_234,234,base.ve,Turén,res_country_state_18,08,14
-res_country_municipality_235,235,base.ve,Andrés Eloy Blanco,res_country_state_19,11,01
-res_country_municipality_236,236,base.ve,Andrés Mata,res_country_state_19,13,02
-res_country_municipality_237,237,base.ve,Arismendi,res_country_state_19,01,03
-res_country_municipality_238,238,base.ve,Benítez,res_country_state_19,02,04
-res_country_municipality_239,239,base.ve,Bermúdez,res_country_state_19,03,05
-res_country_municipality_240,240,base.ve,Bolívar,res_country_state_19,14,06
-res_country_municipality_241,241,base.ve,Cajigal,res_country_state_19,04,07
-res_country_municipality_242,242,base.ve,Cruz Salmerón Acosta,res_country_state_19,15,08
-res_country_municipality_243,243,base.ve,Libertador,res_country_state_19,12,09
-res_country_municipality_244,244,base.ve,Mariño,res_country_state_19,05,10
-res_country_municipality_245,245,base.ve,Mejía,res_country_state_19,06,11
-res_country_municipality_246,246,base.ve,Montes,res_country_state_19,07,12
-res_country_municipality_247,247,base.ve,Ribero,res_country_state_19,08,13
-res_country_municipality_248,248,base.ve,Sucre,res_country_state_19,09,14
-res_country_municipality_249,249,base.ve,Valdéz,res_country_state_19,10,15
-res_country_municipality_2,2,base.ve,Alto Orinoco,res_country_state_2,07,01
-res_country_municipality_335,335,base.ve,Autonomo Atabapo,res_country_state_2,,02
-res_country_municipality_4,4,base.ve,Atures,res_country_state_2,01,03
-res_country_municipality_5,5,base.ve,Autana,res_country_state_2,05,04
-res_country_municipality_336,336,base.ve,Autonomo Maroa,res_country_state_2,,05
-res_country_municipality_7,7,base.ve,Manapiare,res_country_state_2,,06
-res_country_municipality_337,337,base.ve,Autonomo Rio Negro,res_country_state_2,04,07
-res_country_municipality_250,250,base.ve,Andrés Bello,res_country_state_20,18,01
-res_country_municipality_251,251,base.ve,Antonio Rómulo Costa,res_country_state_20,23,02
-res_country_municipality_252,252,base.ve,Ayacucho,res_country_state_20,01,03
-res_country_municipality_253,253,base.ve,Bolívar,res_country_state_20,02,04
-res_country_municipality_254,254,base.ve,Cárdenas,res_country_state_20,04,05
-res_country_municipality_255,255,base.ve,Córdoba,res_country_state_20,10,06
-res_country_municipality_256,256,base.ve,Fernández Feo,res_country_state_20,19,07
-res_country_municipality_257,257,base.ve,Francisco de Miranda,res_country_state_20,24,08
-res_country_municipality_258,258,base.ve,García de Hevia,res_country_state_20,11,09
-res_country_municipality_259,259,base.ve,Guásimos,res_country_state_20,12,10
-res_country_municipality_260,260,base.ve,Independencia,res_country_state_20,03,11
-res_country_municipality_261,261,base.ve,Jáuregui,res_country_state_20,05,12
-res_country_municipality_262,262,base.ve,José María Vargas,res_country_state_20,25,13
-res_country_municipality_263,263,base.ve,Junín,res_country_state_20,06,14
-res_country_municipality_264,264,base.ve,Libertad,res_country_state_20,20,15
-res_country_municipality_265,265,base.ve,Libertador,res_country_state_20,14,16
-res_country_municipality_266,266,base.ve,Lobatera,res_country_state_20,07,17
-res_country_municipality_267,267,base.ve,Michelena,res_country_state_20,13,18
-res_country_municipality_268,268,base.ve,Panamericano,res_country_state_20,15,19
-res_country_municipality_269,269,base.ve,Pedro María Ureña,res_country_state_20,16,20
-res_country_municipality_270,270,base.ve,Rafael Urdaneta,res_country_state_20,26,21
-res_country_municipality_271,271,base.ve,Samuel Darío Maldonado,res_country_state_20,21,22
-res_country_municipality_272,272,base.ve,San Cristóbal,res_country_state_20,08,23
-res_country_municipality_273,273,base.ve,Seboruco,res_country_state_20,22,24
-res_country_municipality_274,274,base.ve,Simón Rodríguez,res_country_state_20,27,25
-res_country_municipality_275,275,base.ve,Sucre,res_country_state_20,17,26
-res_country_municipality_276,276,base.ve,Torbes,res_country_state_20,28,27
-res_country_municipality_277,277,base.ve,Uribante,res_country_state_20,09,28
-res_country_municipality_343,343,base.ve,San Judas Tadeo,res_country_state_20,29,29
-res_country_municipality_292,292,base.ve,Andres Bello,res_country_state_21,15,01
-res_country_municipality_278,278,base.ve,Bocono,res_country_state_21,02,02
-res_country_municipality_293,293,base.ve,Bolivar,res_country_state_21,16,03
-res_country_municipality_279,279,base.ve,Candelaria,res_country_state_21,08,04
-res_country_municipality_280,280,base.ve,Carache,res_country_state_21,03,05
-res_country_municipality_281,281,base.ve,Escuque,res_country_state_21,04,06
-res_country_municipality_294,294,base.ve,Jose Felipe Marquez Cañizales,res_country_state_21,17,07
-res_country_municipality_295,295,base.ve,Juan Vicente Campos Elías,res_country_state_21,18,08
-res_country_municipality_296,296,base.ve,La Ceiba,res_country_state_21,19,09
-res_country_municipality_282,282,base.ve,Miranda,res_country_state_21,09,10
-res_country_municipality_283,283,base.ve,Monte Carmelo,res_country_state_21,10,11
-res_country_municipality_284,284,base.ve,Motatán,res_country_state_21,11,12
-res_country_municipality_344,344,base.ve,Pampan,res_country_state_21,12,13
-res_country_municipality_297,297,base.ve,Pampanito,res_country_state_21,20,14
-res_country_municipality_286,286,base.ve,Rafael Rangel,res_country_state_21,01,15
-res_country_municipality_287,287,base.ve,San Rafael de Carvajal,res_country_state_21,13,16
-res_country_municipality_288,288,base.ve,Sucre,res_country_state_21,14,17
-res_country_municipality_289,289,base.ve,Trujillo,res_country_state_21,05,18
-res_country_municipality_290,290,base.ve,Urdaneta,res_country_state_21,06,19
-res_country_municipality_291,291,base.ve,Valera,res_country_state_21,07,20
-res_country_municipality_346,346,base.ve,Vargas,res_country_state_22,01,01
-res_country_municipality_298,298,base.ve,Aristides Bastidas,res_country_state_23,12,01
-res_country_municipality_299,299,base.ve,Bolivar,res_country_state_23,01,02
-res_country_municipality_300,300,base.ve,Bruzal,res_country_state_23,02,03
-res_country_municipality_301,301,base.ve,Cocorote,res_country_state_23,10,04
-res_country_municipality_302,302,base.ve,Independencia,res_country_state_23,11,05
-res_country_municipality_303,303,base.ve,Jose Antonio Paez,res_country_state_23,08,06
-res_country_municipality_304,304,base.ve,La Trinidad,res_country_state_23,09,07
-res_country_municipality_305,305,base.ve,Manuel Monge,res_country_state_23,13,08
-res_country_municipality_306,306,base.ve,Nirgua,res_country_state_23,03,09
-res_country_municipality_307,307,base.ve,Peña,res_country_state_23,07,10
-res_country_municipality_308,308,base.ve,San Felipe,res_country_state_23,04,11
-res_country_municipality_309,309,base.ve,Sucre,res_country_state_23,05,12
-res_country_municipality_310,310,base.ve,Urachiche,res_country_state_23,06,13
-res_country_municipality_311,311,base.ve,Veroes,res_country_state_23,14,14
-res_country_municipality_312,312,base.ve,Almirante Padilla,res_country_state_24,17,01
-res_country_municipality_313,313,base.ve,Baralt,res_country_state_24,01,02
-res_country_municipality_314,314,base.ve,Cabimas,res_country_state_24,14,03
-res_country_municipality_315,315,base.ve,Catatumbo,res_country_state_24,12,04
-res_country_municipality_316,316,base.ve,Colón,res_country_state_24,03,05
-res_country_municipality_329,329,base.ve,Francisco Javier Pulgar,res_country_state_24,20,06
-res_country_municipality_317,317,base.ve,Jesus Enrique Lossada,res_country_state_24,16,07
-res_country_municipality_330,330,base.ve,Jesus Maria Semprun,res_country_state_24,19,08
-res_country_municipality_318,318,base.ve,La Cañada de Urdaneta,res_country_state_24,10,09
-res_country_municipality_319,319,base.ve,Lagunillas,res_country_state_24,11,10
-res_country_municipality_320,320,base.ve,Machiques de Perijá,res_country_state_24,08,11
-res_country_municipality_321,321,base.ve,Mara,res_country_state_24,04,12
-res_country_municipality_322,322,base.ve,Maracaibo,res_country_state_24,05,13
-res_country_municipality_323,323,base.ve,Miranda,res_country_state_24,06,14
-res_country_municipality_345,345,base.ve,Indigena Bolivariano Guajira,res_country_state_24,07,15
-res_country_municipality_325,325,base.ve,Rosario de Perijá,res_country_state_24,13,16
-res_country_municipality_331,331,base.ve,San Francisco,res_country_state_24,18,17
-res_country_municipality_326,326,base.ve,Santa Rita,res_country_state_24,02,18
-res_country_municipality_332,332,base.ve,Simon Bolívar,res_country_state_24,21,19
-res_country_municipality_327,327,base.ve,Sucre,res_country_state_24,09,20
-res_country_municipality_328,328,base.ve,Valmore Rodríguez,res_country_state_24,15,21
-res_country_municipality_9,9,base.ve,Anaco,res_country_state_3,01,01
-res_country_municipality_10,10,base.ve,Aragua,res_country_state_3,02,02
-res_country_municipality_25,25,base.ve,Fernando Peñalver,res_country_state_3,11,03
-res_country_municipality_15,15,base.ve,Francisco del Carmen Carvajal,res_country_state_3,18,04
-res_country_municipality_23,23,base.ve,Francisco de Miranda,res_country_state_3,09,05
-res_country_municipality_19,19,base.ve,Guanta,res_country_state_3,15,06
-res_country_municipality_20,20,base.ve,Independencia,res_country_state_3,07,07
-res_country_municipality_29,29,base.ve,Juan Antonio Sotillo,res_country_state_3,13,08
-res_country_municipality_14,14,base.ve,Juan Manuel Cajigal,res_country_state_3,05,09
-res_country_municipality_24,24,base.ve,Jose Gregorio Monagas,res_country_state_3,10,10
-res_country_municipality_21,21,base.ve,Libertad,res_country_state_3,08,11
-res_country_municipality_13,13,base.ve,Manuel Ezequiel Bruzal,res_country_state_3,04,12
-res_country_municipality_16,16,base.ve,Pedro Maria Freites,res_country_state_3,06,13
-res_country_municipality_26,26,base.ve,Piritu,res_country_state_3,16,14
-res_country_municipality_18,18,base.ve,San Jose de Guanipa,res_country_state_3,14,15
-res_country_municipality_11,11,base.ve,San Juan de Capistrano,res_country_state_3,21,16
-res_country_municipality_27,27,base.ve,Santa Ana,res_country_state_3,19,17
-res_country_municipality_12,12,base.ve,Simon Bolivar,res_country_state_3,03,18
-res_country_municipality_28,28,base.ve,Simon Rodriguez,res_country_state_3,12,19
-res_country_municipality_17,17,base.ve,General Sir Arthur Mc Gregor,res_country_state_3,20,20
-res_country_municipality_22,22,base.ve,Lic. Diego Bautista Urbaneja,res_country_state_3,17,21
-res_country_municipality_30,30,base.ve,Achaguas,res_country_state_4,01,01
-res_country_municipality_31,31,base.ve,Biruaca,res_country_state_4,07,02
-res_country_municipality_32,32,base.ve,Muñoz,res_country_state_4,02,03
-res_country_municipality_33,33,base.ve,Paez,res_country_state_4,03,04
-res_country_municipality_34,34,base.ve,Pedro Camejo,res_country_state_4,04,05
-res_country_municipality_35,35,base.ve,Rómulo Gallegos,res_country_state_4,05,06
-res_country_municipality_36,36,base.ve,San Fernando,res_country_state_4,06,07
-res_country_municipality_37,37,base.ve,Bolivar,res_country_state_5,11,01
-res_country_municipality_38,38,base.ve,Camatagua,res_country_state_5,15,02
-res_country_municipality_39,39,base.ve,Girardot,res_country_state_5,01,03
-res_country_municipality_40,40,base.ve,José Angel Lamas,res_country_state_5,10,04
-res_country_municipality_41,41,base.ve,José Félix Ribas,res_country_state_5,03,05
-res_country_municipality_42,42,base.ve,José Rafael Revenga,res_country_state_5,16,06
-res_country_municipality_43,43,base.ve,Libertador,res_country_state_5,09,07
-res_country_municipality_44,44,base.ve,Mario Briceño Iragorry,res_country_state_5,13,08
-res_country_municipality_45,45,base.ve,San Casimiro,res_country_state_5,04,09
-res_country_municipality_46,46,base.ve,San Sebastián,res_country_state_5,05,10
-res_country_municipality_47,47,base.ve,Santiago Mariño,res_country_state_5,02,11
-res_country_municipality_48,48,base.ve,Santos Michelena,res_country_state_5,12,12
-res_country_municipality_49,49,base.ve,Sucre,res_country_state_5,06,13
-res_country_municipality_50,50,base.ve,Tovar,res_country_state_5,14,14
-res_country_municipality_51,51,base.ve,Urdaneta,res_country_state_5,07,15
-res_country_municipality_52,52,base.ve,Zamora,res_country_state_5,08,16
-res_country_municipality_54,54,base.ve,Francisco Linares Alcantara,res_country_state_5,17,17
-res_country_municipality_53,53,base.ve,Ocumare de la Costa de Oro,res_country_state_5,18,18
-res_country_municipality_55,55,base.ve,Alberto Arvelo Torrealba,res_country_state_6,09,01
-res_country_municipality_56,56,base.ve,Antonio Jose de Sucre,res_country_state_6,10,02
-res_country_municipality_57,57,base.ve,Arismendi,res_country_state_6,01,03
-res_country_municipality_58,58,base.ve,Barinas,res_country_state_6,02,04
-res_country_municipality_59,59,base.ve,Bolivar,res_country_state_6,03,05
-res_country_municipality_60,60,base.ve,Cruz Paredes,res_country_state_6,11,06
-res_country_municipality_61,61,base.ve,Ezequiel Zamora,res_country_state_6,04,07
-res_country_municipality_62,62,base.ve,Obispos,res_country_state_6,05,08
-res_country_municipality_63,63,base.ve,Pedraza,res_country_state_6,06,09
-res_country_municipality_64,64,base.ve,Rojas,res_country_state_6,07,10
-res_country_municipality_65,65,base.ve,Sosa,res_country_state_6,08,11
-res_country_municipality_338,338,base.ve,Andre Eloy Blanco,res_country_state_6,12,12
-res_country_municipality_66,66,base.ve,Caroní,res_country_state_7,01,01
-res_country_municipality_67,67,base.ve,Cedeño,res_country_state_7,02,02
-res_country_municipality_68,68,base.ve,El Callao,res_country_state_7,10,03
-res_country_municipality_69,69,base.ve,Gran Sabana,res_country_state_7,09,04
-res_country_municipality_70,70,base.ve,Heres,res_country_state_7,03,05
-res_country_municipality_71,71,base.ve,Piar,res_country_state_7,04,06
-res_country_municipality_339,339,base.ve,Bolivariano Angostura,res_country_state_7,08,07
-res_country_municipality_73,73,base.ve,Roscio,res_country_state_7,05,08
-res_country_municipality_74,74,base.ve,Sifontes,res_country_state_7,07,09
-res_country_municipality_75,75,base.ve,Sucre,res_country_state_7,06,10
-res_country_municipality_76,76,base.ve,Padre Pedro Chien,res_country_state_7,11,11
-res_country_municipality_77,77,base.ve,Bejuma,res_country_state_8,01,01
-res_country_municipality_78,78,base.ve,Carlos Arvelo,res_country_state_8,02,02
-res_country_municipality_79,79,base.ve,Diego Ibarra,res_country_state_8,03,03
-res_country_municipality_80,80,base.ve,Guacara,res_country_state_8,04,04
-res_country_municipality_81,81,base.ve,Juan Jose Mora,res_country_state_8,06,05
-res_country_municipality_82,82,base.ve,Libertador,res_country_state_8,14,06
-res_country_municipality_83,83,base.ve,Los Guayos,res_country_state_8,11,07
-res_country_municipality_84,84,base.ve,Miranda,res_country_state_8,10,08
-res_country_municipality_85,85,base.ve,Montalban,res_country_state_8,05,09
-res_country_municipality_86,86,base.ve,Naguanagua,res_country_state_8,12,10
-res_country_municipality_87,87,base.ve,Puerto Cabello,res_country_state_8,07,11
-res_country_municipality_88,88,base.ve,San Diego,res_country_state_8,13,12
-res_country_municipality_89,89,base.ve,San Joaquin,res_country_state_8,08,13
-res_country_municipality_90,90,base.ve,Valencia,res_country_state_8,09,14
-res_country_municipality_91,91,base.ve,Anzoategui,res_country_state_9,01,01
-res_country_municipality_341,341,base.ve,Tinaquillo,res_country_state_9,02,02
-res_country_municipality_93,93,base.ve,Girardot,res_country_state_9,03,03
-res_country_municipality_94,94,base.ve,Lima Blanco,res_country_state_9,08,04
-res_country_municipality_95,95,base.ve,Pao de San Juan Bautista,res_country_state_9,04,05
-res_country_municipality_96,96,base.ve,Ricaurte,res_country_state_9,05,06
-res_country_municipality_97,97,base.ve,Rómulo Gallegos,res_country_state_9,09,07
-res_country_municipality_340,340,base.ve,Ezequiel Zamora,res_country_state_9,06,08
-res_country_municipality_99,99,base.ve,Tinaco,res_country_state_9,07,09
+id,code,country_id/id,name,state_id/id,l10n_ve_cne_code
+res_country_municipality_1,01,base.ve,Libertador,res_country_state_1,01
+res_country_municipality_100,01,base.ve,Antonio Díaz,res_country_state_10,03
+res_country_municipality_101,02,base.ve,Casacoima,res_country_state_10,04
+res_country_municipality_102,03,base.ve,Pedernales,res_country_state_10,02
+res_country_municipality_103,04,base.ve,Tucupita,res_country_state_10,01
+res_country_municipality_104,01,base.ve,Acosta,res_country_state_11,01
+res_country_municipality_105,02,base.ve,Bolívar,res_country_state_11,02
+res_country_municipality_106,03,base.ve,Buchivacoa,res_country_state_11,03
+res_country_municipality_107,04,base.ve,Cacique Manaure,res_country_state_11,21
+res_country_municipality_108,05,base.ve,Carirubana,res_country_state_11,04
+res_country_municipality_109,06,base.ve,Colina,res_country_state_11,05
+res_country_municipality_110,07,base.ve,Dabajuro,res_country_state_11,14
+res_country_municipality_111,08,base.ve,Democracia,res_country_state_11,06
+res_country_municipality_112,09,base.ve,Falcón,res_country_state_11,07
+res_country_municipality_113,10,base.ve,Federación,res_country_state_11,08
+res_country_municipality_114,11,base.ve,Jacura,res_country_state_11,20
+res_country_municipality_115,12,base.ve,Los Taques,res_country_state_11,16
+res_country_municipality_116,13,base.ve,Mauroa,res_country_state_11,09
+res_country_municipality_117,14,base.ve,Miranda,res_country_state_11,10
+res_country_municipality_118,15,base.ve,Monseñor Iturriza,res_country_state_11,15
+res_country_municipality_119,16,base.ve,Palma sola,res_country_state_11,22
+res_country_municipality_120,17,base.ve,Petit,res_country_state_11,11
+res_country_municipality_121,18,base.ve,Píritu,res_country_state_11,17
+res_country_municipality_122,19,base.ve,San Francisco,res_country_state_11,19
+res_country_municipality_123,20,base.ve,Silva,res_country_state_11,12
+res_country_municipality_124,21,base.ve,Sucre,res_country_state_11,23
+res_country_municipality_125,22,base.ve,Tocópero,res_country_state_11,25
+res_country_municipality_126,23,base.ve,Unión,res_country_state_11,18
+res_country_municipality_127,24,base.ve,Urumaco,res_country_state_11,24
+res_country_municipality_128,25,base.ve,Zamora,res_country_state_11,13
+res_country_municipality_129,01,base.ve,Camaguán,res_country_state_12,08
+res_country_municipality_130,02,base.ve,Chaguaramas,res_country_state_12,14
+res_country_municipality_131,03,base.ve,El Socorro,res_country_state_12,11
+res_country_municipality_132,04,base.ve,San Geronimo de Gayabal,res_country_state_12,15
+res_country_municipality_133,05,base.ve,Leonardo Infante,res_country_state_12,01
+res_country_municipality_134,06,base.ve,Las Mercades,res_country_state_12,10
+res_country_municipality_342,07,base.ve,Julian Mellado,res_country_state_12,02
+res_country_municipality_136,08,base.ve,Francisco de Miranda,res_country_state_12,03
+res_country_municipality_137,09,base.ve,Jose Tadeo Monagas,res_country_state_12,04
+res_country_municipality_138,10,base.ve,Ortiz,res_country_state_12,12
+res_country_municipality_139,11,base.ve,Jose Felix Ribas,res_country_state_12,05
+res_country_municipality_140,12,base.ve,Juan German Roscio,res_country_state_12,06
+res_country_municipality_141,13,base.ve,San Jose de Guaribe,res_country_state_12,09
+res_country_municipality_142,14,base.ve,Santa Maria de Ipire,res_country_state_12,13
+res_country_municipality_143,15,base.ve,Pedro Zaraza,res_country_state_12,07
+res_country_municipality_144,01,base.ve,Andres Eloy Blanco,res_country_state_13,08
+res_country_municipality_145,02,base.ve,Crespo,res_country_state_13,01
+res_country_municipality_146,03,base.ve,Iribarren,res_country_state_13,02
+res_country_municipality_147,04,base.ve,Jimenez,res_country_state_13,03
+res_country_municipality_148,05,base.ve,Moran,res_country_state_13,04
+res_country_municipality_149,06,base.ve,Palavecino,res_country_state_13,05
+res_country_municipality_150,07,base.ve,Simón Planas,res_country_state_13,09
+res_country_municipality_151,08,base.ve,Torres,res_country_state_13,06
+res_country_municipality_152,09,base.ve,Urdaneta,res_country_state_13,07
+res_country_municipality_153,01,base.ve,Alberto Adriani,res_country_state_14,01
+res_country_municipality_154,02,base.ve,Andres Bello,res_country_state_14,02
+res_country_municipality_155,03,base.ve,Antonio Pinto Salinas,res_country_state_14,11
+res_country_municipality_156,04,base.ve,Aricagua,res_country_state_14,22
+res_country_municipality_157,05,base.ve,Arzobispo Chacón,res_country_state_14,03
+res_country_municipality_158,06,base.ve,Campo Elías,res_country_state_14,04
+res_country_municipality_159,07,base.ve,Caracciolo Parra Olmedo,res_country_state_14,13
+res_country_municipality_160,08,base.ve,Cardenal Quintero,res_country_state_14,14
+res_country_municipality_161,09,base.ve,Guaraque,res_country_state_14,05
+res_country_municipality_162,10,base.ve,Julio César Salas,res_country_state_14,06
+res_country_municipality_163,11,base.ve,Justo Briceño,res_country_state_14,07
+res_country_municipality_164,12,base.ve,Libertador,res_country_state_14,08
+res_country_municipality_165,13,base.ve,Miranda,res_country_state_14,10
+res_country_municipality_166,14,base.ve,Obispo Ramos de Lora,res_country_state_14,12
+res_country_municipality_167,15,base.ve,Padre Noguera,res_country_state_14,21
+res_country_municipality_168,16,base.ve,Pueblo Llano,res_country_state_14,15
+res_country_municipality_169,17,base.ve,Rangel,res_country_state_14,16
+res_country_municipality_170,18,base.ve,Rivas Dávila,res_country_state_14,17
+res_country_municipality_171,19,base.ve,Santos Marquina,res_country_state_14,09
+res_country_municipality_172,20,base.ve,Sucre,res_country_state_14,18
+res_country_municipality_173,21,base.ve,Tovar,res_country_state_14,19
+res_country_municipality_174,22,base.ve,Tulio Febres Cordero,res_country_state_14,20
+res_country_municipality_175,23,base.ve,Zea,res_country_state_14,23
+res_country_municipality_176,01,base.ve,Acevedo,res_country_state_15,01
+res_country_municipality_177,02,base.ve,Andrés Bello,res_country_state_15,14
+res_country_municipality_178,03,base.ve,Baruta,res_country_state_15,16
+res_country_municipality_179,04,base.ve,Brión,res_country_state_15,02
+res_country_municipality_180,05,base.ve,Buroz,res_country_state_15,20
+res_country_municipality_181,06,base.ve,Carrizal,res_country_state_15,17
+res_country_municipality_182,07,base.ve,Chacao,res_country_state_15,18
+res_country_municipality_183,08,base.ve,Cristóbal Rojas,res_country_state_15,12
+res_country_municipality_184,09,base.ve,El Hatillo,res_country_state_15,19
+res_country_municipality_185,10,base.ve,Guaicaipuro,res_country_state_15,03
+res_country_municipality_186,11,base.ve,Independencia,res_country_state_15,04
+res_country_municipality_187,12,base.ve,Lander,res_country_state_15,05
+res_country_municipality_188,13,base.ve,Los Salias,res_country_state_15,13
+res_country_municipality_189,14,base.ve,Páez,res_country_state_15,06
+res_country_municipality_190,15,base.ve,Paz Castillo,res_country_state_15,07
+res_country_municipality_191,16,base.ve,Pedro Gual,res_country_state_15,21
+res_country_municipality_192,17,base.ve,Plaza,res_country_state_15,08
+res_country_municipality_193,18,base.ve,Simón Bolívar,res_country_state_15,15
+res_country_municipality_194,19,base.ve,Sucre,res_country_state_15,09
+res_country_municipality_195,20,base.ve,Urdaneta,res_country_state_15,10
+res_country_municipality_196,21,base.ve,Zamora,res_country_state_15,11
+res_country_municipality_197,01,base.ve,Acosta,res_country_state_16,01
+res_country_municipality_198,02,base.ve,Aguasay,res_country_state_16,11
+res_country_municipality_199,03,base.ve,Bolívar,res_country_state_16,02
+res_country_municipality_200,04,base.ve,Caripe,res_country_state_16,03
+res_country_municipality_201,05,base.ve,Cedeño,res_country_state_16,04
+res_country_municipality_202,06,base.ve,Ezequiel Zamora,res_country_state_16,05
+res_country_municipality_203,07,base.ve,Libertador,res_country_state_16,06
+res_country_municipality_204,08,base.ve,Maturín,res_country_state_16,07
+res_country_municipality_205,09,base.ve,Piar,res_country_state_16,08
+res_country_municipality_206,10,base.ve,Punceres,res_country_state_16,09
+res_country_municipality_207,11,base.ve,Santa Bárbara,res_country_state_16,12
+res_country_municipality_208,12,base.ve,Sotillo,res_country_state_16,10
+res_country_municipality_209,13,base.ve,Uracoa,res_country_state_16,13
+res_country_municipality_210,01,base.ve,Antolín del Campo,res_country_state_17,10
+res_country_municipality_211,02,base.ve,Arismendi,res_country_state_17,01
+res_country_municipality_212,03,base.ve,Díaz,res_country_state_17,02
+res_country_municipality_213,04,base.ve,García,res_country_state_17,11
+res_country_municipality_214,05,base.ve,Gómez,res_country_state_17,03
+res_country_municipality_215,06,base.ve,Maneiro,res_country_state_17,04
+res_country_municipality_216,07,base.ve,Marcano,res_country_state_17,05
+res_country_municipality_217,08,base.ve,Mariño,res_country_state_17,06
+res_country_municipality_218,09,base.ve,Península de Macanao,res_country_state_17,07
+res_country_municipality_219,10,base.ve,Tubores,res_country_state_17,09
+res_country_municipality_220,11,base.ve,Villalba,res_country_state_17,08
+res_country_municipality_221,01,base.ve,Agua Blanca,res_country_state_18,10
+res_country_municipality_222,02,base.ve,Araure,res_country_state_18,01
+res_country_municipality_223,03,base.ve,Esteller,res_country_state_18,02
+res_country_municipality_224,04,base.ve,Guanare,res_country_state_18,03
+res_country_municipality_225,05,base.ve,Guanarito,res_country_state_18,04
+res_country_municipality_226,06,base.ve,Monseñor José Vicente de Unda,res_country_state_18,09
+res_country_municipality_227,07,base.ve,Ospino,res_country_state_18,05
+res_country_municipality_228,08,base.ve,Páez,res_country_state_18,06
+res_country_municipality_229,09,base.ve,Papelón,res_country_state_18,11
+res_country_municipality_230,10,base.ve,San Genaro de Boconoíto,res_country_state_18,12
+res_country_municipality_231,11,base.ve,San Rafael de Onoto,res_country_state_18,13
+res_country_municipality_232,12,base.ve,Santa Rosalía,res_country_state_18,14
+res_country_municipality_233,13,base.ve,Sucre,res_country_state_18,07
+res_country_municipality_234,14,base.ve,Turén,res_country_state_18,08
+res_country_municipality_235,01,base.ve,Andrés Eloy Blanco,res_country_state_19,11
+res_country_municipality_236,02,base.ve,Andrés Mata,res_country_state_19,13
+res_country_municipality_237,03,base.ve,Arismendi,res_country_state_19,01
+res_country_municipality_238,04,base.ve,Benítez,res_country_state_19,02
+res_country_municipality_239,05,base.ve,Bermúdez,res_country_state_19,03
+res_country_municipality_240,06,base.ve,Bolívar,res_country_state_19,14
+res_country_municipality_241,07,base.ve,Cajigal,res_country_state_19,04
+res_country_municipality_242,08,base.ve,Cruz Salmerón Acosta,res_country_state_19,15
+res_country_municipality_243,09,base.ve,Libertador,res_country_state_19,12
+res_country_municipality_244,10,base.ve,Mariño,res_country_state_19,05
+res_country_municipality_245,11,base.ve,Mejía,res_country_state_19,06
+res_country_municipality_246,12,base.ve,Montes,res_country_state_19,07
+res_country_municipality_247,13,base.ve,Ribero,res_country_state_19,08
+res_country_municipality_248,14,base.ve,Sucre,res_country_state_19,09
+res_country_municipality_249,15,base.ve,Valdéz,res_country_state_19,10
+res_country_municipality_2,01,base.ve,Alto Orinoco,res_country_state_2,07
+res_country_municipality_335,02,base.ve,Autonomo Atabapo,res_country_state_2,
+res_country_municipality_4,03,base.ve,Atures,res_country_state_2,01
+res_country_municipality_5,04,base.ve,Autana,res_country_state_2,05
+res_country_municipality_336,05,base.ve,Autonomo Maroa,res_country_state_2,
+res_country_municipality_7,06,base.ve,Manapiare,res_country_state_2,
+res_country_municipality_337,07,base.ve,Autonomo Rio Negro,res_country_state_2,04
+res_country_municipality_250,01,base.ve,Andrés Bello,res_country_state_20,18
+res_country_municipality_251,02,base.ve,Antonio Rómulo Costa,res_country_state_20,23
+res_country_municipality_252,03,base.ve,Ayacucho,res_country_state_20,01
+res_country_municipality_253,04,base.ve,Bolívar,res_country_state_20,02
+res_country_municipality_254,05,base.ve,Cárdenas,res_country_state_20,04
+res_country_municipality_255,06,base.ve,Córdoba,res_country_state_20,10
+res_country_municipality_256,07,base.ve,Fernández Feo,res_country_state_20,19
+res_country_municipality_257,08,base.ve,Francisco de Miranda,res_country_state_20,24
+res_country_municipality_258,09,base.ve,García de Hevia,res_country_state_20,11
+res_country_municipality_259,10,base.ve,Guásimos,res_country_state_20,12
+res_country_municipality_260,11,base.ve,Independencia,res_country_state_20,03
+res_country_municipality_261,12,base.ve,Jáuregui,res_country_state_20,05
+res_country_municipality_262,13,base.ve,José María Vargas,res_country_state_20,25
+res_country_municipality_263,14,base.ve,Junín,res_country_state_20,06
+res_country_municipality_264,15,base.ve,Libertad,res_country_state_20,20
+res_country_municipality_265,16,base.ve,Libertador,res_country_state_20,14
+res_country_municipality_266,17,base.ve,Lobatera,res_country_state_20,07
+res_country_municipality_267,18,base.ve,Michelena,res_country_state_20,13
+res_country_municipality_268,19,base.ve,Panamericano,res_country_state_20,15
+res_country_municipality_269,20,base.ve,Pedro María Ureña,res_country_state_20,16
+res_country_municipality_270,21,base.ve,Rafael Urdaneta,res_country_state_20,26
+res_country_municipality_271,22,base.ve,Samuel Darío Maldonado,res_country_state_20,21
+res_country_municipality_272,23,base.ve,San Cristóbal,res_country_state_20,08
+res_country_municipality_273,24,base.ve,Seboruco,res_country_state_20,22
+res_country_municipality_274,25,base.ve,Simón Rodríguez,res_country_state_20,27
+res_country_municipality_275,26,base.ve,Sucre,res_country_state_20,17
+res_country_municipality_276,27,base.ve,Torbes,res_country_state_20,28
+res_country_municipality_277,28,base.ve,Uribante,res_country_state_20,09
+res_country_municipality_343,29,base.ve,San Judas Tadeo,res_country_state_20,29
+res_country_municipality_292,01,base.ve,Andres Bello,res_country_state_21,15
+res_country_municipality_278,02,base.ve,Bocono,res_country_state_21,02
+res_country_municipality_293,03,base.ve,Bolivar,res_country_state_21,16
+res_country_municipality_279,04,base.ve,Candelaria,res_country_state_21,08
+res_country_municipality_280,05,base.ve,Carache,res_country_state_21,03
+res_country_municipality_281,06,base.ve,Escuque,res_country_state_21,04
+res_country_municipality_294,07,base.ve,Jose Felipe Marquez Cañizales,res_country_state_21,17
+res_country_municipality_295,08,base.ve,Juan Vicente Campos Elías,res_country_state_21,18
+res_country_municipality_296,09,base.ve,La Ceiba,res_country_state_21,19
+res_country_municipality_282,10,base.ve,Miranda,res_country_state_21,09
+res_country_municipality_283,11,base.ve,Monte Carmelo,res_country_state_21,10
+res_country_municipality_284,12,base.ve,Motatán,res_country_state_21,11
+res_country_municipality_344,13,base.ve,Pampan,res_country_state_21,12
+res_country_municipality_297,14,base.ve,Pampanito,res_country_state_21,20
+res_country_municipality_286,15,base.ve,Rafael Rangel,res_country_state_21,01
+res_country_municipality_287,16,base.ve,San Rafael de Carvajal,res_country_state_21,13
+res_country_municipality_288,17,base.ve,Sucre,res_country_state_21,14
+res_country_municipality_289,18,base.ve,Trujillo,res_country_state_21,05
+res_country_municipality_290,19,base.ve,Urdaneta,res_country_state_21,06
+res_country_municipality_291,20,base.ve,Valera,res_country_state_21,07
+res_country_municipality_346,01,base.ve,Vargas,res_country_state_22,01
+res_country_municipality_298,01,base.ve,Aristides Bastidas,res_country_state_23,12
+res_country_municipality_299,02,base.ve,Bolivar,res_country_state_23,01
+res_country_municipality_300,03,base.ve,Bruzal,res_country_state_23,02
+res_country_municipality_301,04,base.ve,Cocorote,res_country_state_23,10
+res_country_municipality_302,05,base.ve,Independencia,res_country_state_23,11
+res_country_municipality_303,06,base.ve,Jose Antonio Paez,res_country_state_23,08
+res_country_municipality_304,07,base.ve,La Trinidad,res_country_state_23,09
+res_country_municipality_305,08,base.ve,Manuel Monge,res_country_state_23,13
+res_country_municipality_306,09,base.ve,Nirgua,res_country_state_23,03
+res_country_municipality_307,10,base.ve,Peña,res_country_state_23,07
+res_country_municipality_308,11,base.ve,San Felipe,res_country_state_23,04
+res_country_municipality_309,12,base.ve,Sucre,res_country_state_23,05
+res_country_municipality_310,13,base.ve,Urachiche,res_country_state_23,06
+res_country_municipality_311,14,base.ve,Veroes,res_country_state_23,14
+res_country_municipality_312,01,base.ve,Almirante Padilla,res_country_state_24,17
+res_country_municipality_313,02,base.ve,Baralt,res_country_state_24,01
+res_country_municipality_314,03,base.ve,Cabimas,res_country_state_24,14
+res_country_municipality_315,04,base.ve,Catatumbo,res_country_state_24,12
+res_country_municipality_316,05,base.ve,Colón,res_country_state_24,03
+res_country_municipality_329,06,base.ve,Francisco Javier Pulgar,res_country_state_24,20
+res_country_municipality_317,07,base.ve,Jesus Enrique Lossada,res_country_state_24,16
+res_country_municipality_330,08,base.ve,Jesus Maria Semprun,res_country_state_24,19
+res_country_municipality_318,09,base.ve,La Cañada de Urdaneta,res_country_state_24,10
+res_country_municipality_319,10,base.ve,Lagunillas,res_country_state_24,11
+res_country_municipality_320,11,base.ve,Machiques de Perijá,res_country_state_24,08
+res_country_municipality_321,12,base.ve,Mara,res_country_state_24,04
+res_country_municipality_322,13,base.ve,Maracaibo,res_country_state_24,05
+res_country_municipality_323,14,base.ve,Miranda,res_country_state_24,06
+res_country_municipality_345,15,base.ve,Indigena Bolivariano Guajira,res_country_state_24,07
+res_country_municipality_325,16,base.ve,Rosario de Perijá,res_country_state_24,13
+res_country_municipality_331,17,base.ve,San Francisco,res_country_state_24,18
+res_country_municipality_326,18,base.ve,Santa Rita,res_country_state_24,02
+res_country_municipality_332,19,base.ve,Simon Bolívar,res_country_state_24,21
+res_country_municipality_327,20,base.ve,Sucre,res_country_state_24,09
+res_country_municipality_328,21,base.ve,Valmore Rodríguez,res_country_state_24,15
+res_country_municipality_9,01,base.ve,Anaco,res_country_state_3,01
+res_country_municipality_10,02,base.ve,Aragua,res_country_state_3,02
+res_country_municipality_25,03,base.ve,Fernando Peñalver,res_country_state_3,11
+res_country_municipality_15,04,base.ve,Francisco del Carmen Carvajal,res_country_state_3,18
+res_country_municipality_23,05,base.ve,Francisco de Miranda,res_country_state_3,09
+res_country_municipality_19,06,base.ve,Guanta,res_country_state_3,15
+res_country_municipality_20,07,base.ve,Independencia,res_country_state_3,07
+res_country_municipality_29,08,base.ve,Juan Antonio Sotillo,res_country_state_3,13
+res_country_municipality_14,09,base.ve,Juan Manuel Cajigal,res_country_state_3,05
+res_country_municipality_24,10,base.ve,Jose Gregorio Monagas,res_country_state_3,10
+res_country_municipality_21,11,base.ve,Libertad,res_country_state_3,08
+res_country_municipality_13,12,base.ve,Manuel Ezequiel Bruzal,res_country_state_3,04
+res_country_municipality_16,13,base.ve,Pedro Maria Freites,res_country_state_3,06
+res_country_municipality_26,14,base.ve,Piritu,res_country_state_3,16
+res_country_municipality_18,15,base.ve,San Jose de Guanipa,res_country_state_3,14
+res_country_municipality_11,16,base.ve,San Juan de Capistrano,res_country_state_3,21
+res_country_municipality_27,17,base.ve,Santa Ana,res_country_state_3,19
+res_country_municipality_12,18,base.ve,Simon Bolivar,res_country_state_3,03
+res_country_municipality_28,19,base.ve,Simon Rodriguez,res_country_state_3,12
+res_country_municipality_17,20,base.ve,General Sir Arthur Mc Gregor,res_country_state_3,20
+res_country_municipality_22,21,base.ve,Lic. Diego Bautista Urbaneja,res_country_state_3,17
+res_country_municipality_30,01,base.ve,Achaguas,res_country_state_4,01
+res_country_municipality_31,02,base.ve,Biruaca,res_country_state_4,07
+res_country_municipality_32,03,base.ve,Muñoz,res_country_state_4,02
+res_country_municipality_33,04,base.ve,Paez,res_country_state_4,03
+res_country_municipality_34,05,base.ve,Pedro Camejo,res_country_state_4,04
+res_country_municipality_35,06,base.ve,Rómulo Gallegos,res_country_state_4,05
+res_country_municipality_36,07,base.ve,San Fernando,res_country_state_4,06
+res_country_municipality_37,01,base.ve,Bolivar,res_country_state_5,11
+res_country_municipality_38,02,base.ve,Camatagua,res_country_state_5,15
+res_country_municipality_39,03,base.ve,Girardot,res_country_state_5,01
+res_country_municipality_40,04,base.ve,José Angel Lamas,res_country_state_5,10
+res_country_municipality_41,05,base.ve,José Félix Ribas,res_country_state_5,03
+res_country_municipality_42,06,base.ve,José Rafael Revenga,res_country_state_5,16
+res_country_municipality_43,07,base.ve,Libertador,res_country_state_5,09
+res_country_municipality_44,08,base.ve,Mario Briceño Iragorry,res_country_state_5,13
+res_country_municipality_45,09,base.ve,San Casimiro,res_country_state_5,04
+res_country_municipality_46,10,base.ve,San Sebastián,res_country_state_5,05
+res_country_municipality_47,11,base.ve,Santiago Mariño,res_country_state_5,02
+res_country_municipality_48,12,base.ve,Santos Michelena,res_country_state_5,12
+res_country_municipality_49,13,base.ve,Sucre,res_country_state_5,06
+res_country_municipality_50,14,base.ve,Tovar,res_country_state_5,14
+res_country_municipality_51,15,base.ve,Urdaneta,res_country_state_5,07
+res_country_municipality_52,16,base.ve,Zamora,res_country_state_5,08
+res_country_municipality_54,17,base.ve,Francisco Linares Alcantara,res_country_state_5,17
+res_country_municipality_53,18,base.ve,Ocumare de la Costa de Oro,res_country_state_5,18
+res_country_municipality_55,01,base.ve,Alberto Arvelo Torrealba,res_country_state_6,09
+res_country_municipality_56,02,base.ve,Antonio Jose de Sucre,res_country_state_6,10
+res_country_municipality_57,03,base.ve,Arismendi,res_country_state_6,01
+res_country_municipality_58,04,base.ve,Barinas,res_country_state_6,02
+res_country_municipality_59,05,base.ve,Bolivar,res_country_state_6,03
+res_country_municipality_60,06,base.ve,Cruz Paredes,res_country_state_6,11
+res_country_municipality_61,07,base.ve,Ezequiel Zamora,res_country_state_6,04
+res_country_municipality_62,08,base.ve,Obispos,res_country_state_6,05
+res_country_municipality_63,09,base.ve,Pedraza,res_country_state_6,06
+res_country_municipality_64,10,base.ve,Rojas,res_country_state_6,07
+res_country_municipality_65,11,base.ve,Sosa,res_country_state_6,08
+res_country_municipality_338,12,base.ve,Andre Eloy Blanco,res_country_state_6,12
+res_country_municipality_66,01,base.ve,Caroní,res_country_state_7,01
+res_country_municipality_67,02,base.ve,Cedeño,res_country_state_7,02
+res_country_municipality_68,03,base.ve,El Callao,res_country_state_7,10
+res_country_municipality_69,04,base.ve,Gran Sabana,res_country_state_7,09
+res_country_municipality_70,05,base.ve,Heres,res_country_state_7,03
+res_country_municipality_71,06,base.ve,Piar,res_country_state_7,04
+res_country_municipality_339,07,base.ve,Bolivariano Angostura,res_country_state_7,08
+res_country_municipality_73,08,base.ve,Roscio,res_country_state_7,05
+res_country_municipality_74,09,base.ve,Sifontes,res_country_state_7,07
+res_country_municipality_75,10,base.ve,Sucre,res_country_state_7,06
+res_country_municipality_76,11,base.ve,Padre Pedro Chien,res_country_state_7,11
+res_country_municipality_77,01,base.ve,Bejuma,res_country_state_8,01
+res_country_municipality_78,02,base.ve,Carlos Arvelo,res_country_state_8,02
+res_country_municipality_79,03,base.ve,Diego Ibarra,res_country_state_8,03
+res_country_municipality_80,04,base.ve,Guacara,res_country_state_8,04
+res_country_municipality_81,05,base.ve,Juan Jose Mora,res_country_state_8,06
+res_country_municipality_82,06,base.ve,Libertador,res_country_state_8,14
+res_country_municipality_83,07,base.ve,Los Guayos,res_country_state_8,11
+res_country_municipality_84,08,base.ve,Miranda,res_country_state_8,10
+res_country_municipality_85,09,base.ve,Montalban,res_country_state_8,05
+res_country_municipality_86,10,base.ve,Naguanagua,res_country_state_8,12
+res_country_municipality_87,11,base.ve,Puerto Cabello,res_country_state_8,07
+res_country_municipality_88,12,base.ve,San Diego,res_country_state_8,13
+res_country_municipality_89,13,base.ve,San Joaquin,res_country_state_8,08
+res_country_municipality_90,14,base.ve,Valencia,res_country_state_8,09
+res_country_municipality_91,01,base.ve,Anzoategui,res_country_state_9,01
+res_country_municipality_341,02,base.ve,Tinaquillo,res_country_state_9,02
+res_country_municipality_93,03,base.ve,Girardot,res_country_state_9,03
+res_country_municipality_94,04,base.ve,Lima Blanco,res_country_state_9,08
+res_country_municipality_95,05,base.ve,Pao de San Juan Bautista,res_country_state_9,04
+res_country_municipality_96,06,base.ve,Ricaurte,res_country_state_9,05
+res_country_municipality_97,07,base.ve,Rómulo Gallegos,res_country_state_9,09
+res_country_municipality_340,08,base.ve,Ezequiel Zamora,res_country_state_9,06
+res_country_municipality_99,09,base.ve,Tinaco,res_country_state_9,07

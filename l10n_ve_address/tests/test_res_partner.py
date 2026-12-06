@@ -18,11 +18,11 @@ class TestResPartner(TransactionCase):
         self.assertEqual(self.state.country_id, self.env.ref("base.ve"))
         self.assertIn(self.state, self.municipality.state_id)
         self.assertTrue(self.parish)
-        self.assertEqual(self.state.l10n_ve_ine_code, "01")
+        self.assertEqual(self.state.code, "01")
         self.assertEqual(self.state.l10n_ve_cne_code, "01")
-        self.assertEqual(self.municipality.l10n_ve_ine_code, "01")
+        self.assertEqual(self.municipality.code, "01")
         self.assertEqual(self.municipality.l10n_ve_cne_code, "01")
-        self.assertEqual(self.parish.l10n_ve_ine_code, "01")
+        self.assertEqual(self.parish.code, "01")
         self.assertEqual(self.parish.l10n_ve_cne_code, "01")
 
     def test_territory_counts(self):
@@ -37,7 +37,7 @@ class TestResPartner(TransactionCase):
     def test_la_guaira_codes(self):
         state = self.env.ref("l10n_ve_address.res_country_state_22")
         self.assertEqual(state.name, "La Guaira")
-        self.assertEqual(state.l10n_ve_ine_code, "24")
+        self.assertEqual(state.code, "24")
         self.assertEqual(state.l10n_ve_cne_code, "24")
 
     def test_onchange_municipality_clears_parish(self):
