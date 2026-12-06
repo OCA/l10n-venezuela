@@ -9,11 +9,7 @@
                 <field name="code" />
                 <field name="l10n_ve_cne_code" optional="hide" />
                 <field name="country_id" />
-                <field
-                    name="state_id"
-                    widget="many2many_tags"
-                    domain="[('country_id.code','ilike','ve')]"
-                />
+                <field name="state_id" domain="[('country_id.code','ilike','ve')]" />
                 <field name="name" />
             </list>
         </field>
@@ -33,7 +29,6 @@
                         <field name="country_id" />
                         <field
                             name="state_id"
-                            widget="many2many_tags"
                             domain="[('country_id.code','ilike','ve')]"
                         />
                         <field name="name" />

@@ -1,25 +1,25 @@
 id,code,country_id/id,name,l10n_ve_cne_code
-res_country_state_1,01,base.ve,Distrito Capital,01
-res_country_state_2,02,base.ve,Amazonas,22
-res_country_state_3,03,base.ve,Anzoátegui,02
-res_country_state_4,04,base.ve,Apure,03
-res_country_state_5,05,base.ve,Aragua,04
-res_country_state_6,06,base.ve,Barinas,05
-res_country_state_7,07,base.ve,Bolívar,06
-res_country_state_8,08,base.ve,Carabobo,07
-res_country_state_9,09,base.ve,Cojedes,08
-res_country_state_10,10,base.ve,Delta Amacuro,23
-res_country_state_11,11,base.ve,Falcón,09
-res_country_state_12,12,base.ve,Guárico,10
-res_country_state_13,13,base.ve,Lara,11
-res_country_state_14,14,base.ve,Mérida,12
-res_country_state_15,15,base.ve,Miranda,13
-res_country_state_16,16,base.ve,Monagas,14
-res_country_state_17,17,base.ve,Nueva Esparta,15
-res_country_state_18,18,base.ve,Portuguesa,16
-res_country_state_19,19,base.ve,Sucre,17
-res_country_state_20,20,base.ve,Táchira,18
-res_country_state_21,21,base.ve,Trujillo,19
-res_country_state_23,22,base.ve,Yaracuy,20
-res_country_state_24,23,base.ve,Zulia,21
-res_country_state_22,24,base.ve,La Guaira,24
+res_country_state_ve_01,01,base.ve,Distrito Capital,01
+res_country_state_ve_02,02,base.ve,Amazonas,22
+res_country_state_ve_03,03,base.ve,Anzoátegui,02
+res_country_state_ve_04,04,base.ve,Apure,03
+res_country_state_ve_05,05,base.ve,Aragua,04
+res_country_state_ve_06,06,base.ve,Barinas,05
+res_country_state_ve_07,07,base.ve,Bolívar,06
+res_country_state_ve_08,08,base.ve,Carabobo,07
+res_country_state_ve_09,09,base.ve,Cojedes,08
+res_country_state_ve_10,10,base.ve,Delta Amacuro,23
+res_country_state_ve_11,11,base.ve,Falcón,09
+res_country_state_ve_12,12,base.ve,Guárico,10
+res_country_state_ve_13,13,base.ve,Lara,11
+res_country_state_ve_14,14,base.ve,Mérida,12
+res_country_state_ve_15,15,base.ve,Miranda,13
+res_country_state_ve_16,16,base.ve,Monagas,14
+res_country_state_ve_17,17,base.ve,Nueva Esparta,15
+res_country_state_ve_18,18,base.ve,Portuguesa,16
+res_country_state_ve_19,19,base.ve,Sucre,17
+res_country_state_ve_20,20,base.ve,Táchira,18
+res_country_state_ve_21,21,base.ve,Trujillo,19
+res_country_state_ve_22,22,base.ve,Yaracuy,20
+res_country_state_ve_23,23,base.ve,Zulia,21
+res_country_state_ve_24,24,base.ve,La Guaira,24

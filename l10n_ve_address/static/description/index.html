@@ -383,29 +383,34 @@ parishes (<tt class="docutils literal">res.country.parish</tt>), preloaded with 
 the standard <em>Code</em> field and their CNE code when available.</li>
 <li><em>Municipality</em> and <em>Parish</em> fields on contacts, filtered by the
 selected state and municipality.</li>
+<li>External IDs derived from the INE codes, so they remain stable when
+the territory data is updated.</li>
 </ul>
+<div class="section" id="data-source">
+<h2>Data source</h2>
+<p>The territory data was retrieved from the official SEGEN/APN API at
+<a class="reference external" href="https://apisegen.apn.gob.ve">https://apisegen.apn.gob.ve</a> on 2026-12-06. The API provides the INE and
+CNE codes used in this module.</p>
+<p>The module code is licensed under AGPL-3. The API documentation does not
+declare a specific license for the data; the source and retrieval date
+are documented here.</p>
 <p><strong>Table of contents</strong></p>
 <div class="contents local topic" id="contents">
 <ul class="simple">
 <li><a class="reference internal" href="#use-cases-context" id="toc-entry-1">Use Cases / Context</a></li>
 <li><a class="reference internal" href="#usage" id="toc-entry-2">Usage</a></li>
 <li><a class="reference internal" href="#bug-tracker" id="toc-entry-3">Bug Tracker</a></li>
-<li><a class="reference internal" href="#credits" id="toc-entry-4">Credits</a><ul>
-<li><a class="reference internal" href="#authors" id="toc-entry-5">Authors</a></li>
-<li><a class="reference internal" href="#contributors" id="toc-entry-6">Contributors</a></li>
-<li><a class="reference internal" href="#maintainers" id="toc-entry-7">Maintainers</a></li>
-</ul>
-</li>
+<li><a class="reference internal" href="#credits" id="toc-entry-4">Credits</a></li>
 </ul>
 </div>
 <div class="section" id="use-cases-context">
-<h2><a class="toc-backref" href="#toc-entry-1">Use Cases / Context</a></h2>
+<h3><a class="toc-backref" href="#toc-entry-1">Use Cases / Context</a></h3>
 <p>Venezuelan invoices and tax documents need the fiscal address of the
 customer, which includes its municipality and parish. This module
 provides that data independently from the accounting localization.</p>
 </div>
 <div class="section" id="usage">
-<h2><a class="toc-backref" href="#toc-entry-2">Usage</a></h2>
+<h3><a class="toc-backref" href="#toc-entry-2">Usage</a></h3>
 <ol class="arabic simple">
 <li>Open a contact whose country is Venezuela.</li>
 <li>Select the state.</li>
@@ -417,7 +422,7 @@ listed.</li>
 municipality clears the parish.</p>
 </div>
 <div class="section" id="bug-tracker">
-<h2><a class="toc-backref" href="#toc-entry-3">Bug Tracker</a></h2>
+<h3><a class="toc-backref" href="#toc-entry-3">Bug Tracker</a></h3>
 <p>Bugs are tracked on <a class="reference external" href="https://github.com/OCA/l10n-venezuela/issues">GitHub Issues</a>.
 In case of trouble, please check there if your issue has already been reported.
 If you spotted it first, help us to smash it by providing a detailed and welcomed
@@ -425,21 +430,23 @@ If you spotted it first, help us to smash it by providing a detailed and welcome
 <p>Do not contact contributors directly about support or help with technical issues.</p>
 </div>
 <div class="section" id="credits">
-<h2><a class="toc-backref" href="#toc-entry-4">Credits</a></h2>
+<h3><a class="toc-backref" href="#toc-entry-4">Credits</a></h3>
+</div>
+</div>
 <div class="section" id="authors">
-<h3><a class="toc-backref" href="#toc-entry-5">Authors</a></h3>
+<h2>Authors</h2>
 <ul class="simple">
 <li>Anderson Armeya</li>
 </ul>
 </div>
 <div class="section" id="contributors">
-<h3><a class="toc-backref" href="#toc-entry-6">Contributors</a></h3>
+<h2>Contributors</h2>
 <ul class="simple">
 <li>andyengit</li>
 </ul>
 </div>
 <div class="section" id="maintainers">
-<h3><a class="toc-backref" href="#toc-entry-7">Maintainers</a></h3>
+<h2>Maintainers</h2>
 <p>This module is maintained by the OCA.</p>
 <a class="reference external image-reference" href="https://odoo-community.org">
 <img alt="Odoo Community Association" src="https://odoo-community.org/logo.png" />
@@ -451,7 +458,6 @@ promote its widespread use.</p>
 <p><a class="reference external image-reference" href="https://github.com/andyengit"><img alt="andyengit" src="https://github.com/andyengit.png?size=40px" /></a></p>
 <p>This module is part of the <a class="reference external" href="https://github.com/OCA/l10n-venezuela/tree/19.0/l10n_ve_address">OCA/l10n-venezuela</a> project on GitHub.</p>
 <p>You are welcome to contribute. To learn how please visit <a class="reference external" href="https://odoo-community.org/page/Contribute">https://odoo-community.org/page/Contribute</a>.</p>
-</div>
 </div>
 </div>
 </div>
