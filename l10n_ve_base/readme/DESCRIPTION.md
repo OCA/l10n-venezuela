@@ -19,4 +19,7 @@ El plan de cuentas VEN-NIF está en el módulo `l10n_ve_vennif_chart`.
 
 Las vistas solo filtran por país y tipo de documento. La naturaleza se deriva
 del RIF y el tipo de persona combina la naturaleza con la residencia fiscal
-seleccionada. Este módulo no incluye validaciones fiscales ni reportes.
+seleccionada. Este módulo no incluye reportes. Su única validación fiscal es
+la unicidad del número de control por emisor en compañías venezolanas: la
+compañía para documentos de venta y el proveedor para documentos de compra,
+entre facturas, notas de crédito y notas de débito.

@@ -1,6 +1,7 @@
 from datetime import timezone
 
 from odoo import api, fields, models
+from odoo.exceptions import ValidationError
 
 
 class AccountMove(models.Model):
@@ -54,13 +55,71 @@ class AccountMove(models.Model):
         readonly=True,
     )
 
+    @api.constrains(
+        "l10n_ve_control_number", "partner_id", "move_type", "company_id", "state"
+    )
+    def _check_l10n_ve_control_number_unique(self):
+        for move in self:
+            if (
+                move.country_code != "VE"
+                or not move.is_invoice(include_receipts=True)
+                or not move.l10n_ve_control_number
+            ):
+                continue
+            # sudo: record rules (e.g. salesmen restricted to their own
+            # documents) would hide the duplicate; the domain keeps the
+            # search inside the issuer's company.
+            if self.sudo().search_count(
+                move._l10n_ve_control_number_issuer_domain(), limit=1
+            ):
+                raise ValidationError(
+                    self.env._(
+                        "Control Number %s is already used by another "
+                        "document of the same issuer.",
+                        move.l10n_ve_control_number,
+                    )
+                )
+
+    def _l10n_ve_control_number_issuer_domain(self):
+        """Documents sharing the control number series of this document.
+
+        The series covers invoices, credit and debit notes of one issuer:
+        the company for sales documents, the supplier (commercial partner,
+        so all its contacts count as one issuer) for purchase documents.
+        """
+        self.ensure_one()
+        domain = [
+            ("id", "!=", self.id),
+            ("company_id", "=", self.company_id.id),
+            ("l10n_ve_control_number", "=", self.l10n_ve_control_number),
+            ("state", "!=", "cancel"),
+        ]
+        if self.is_sale_document(include_receipts=True):
+            return domain + [
+                ("move_type", "in", self.get_sale_types(include_receipts=True))
+            ]
+        return domain + [
+            ("move_type", "in", self.get_purchase_types(include_receipts=True)),
+            ("commercial_partner_id", "=", self.commercial_partner_id.id),
+        ]
+
+    @api.model
+    def _l10n_ve_strip_control_number(self, vals):
+        """Strip the control number so spacing cannot dodge uniqueness."""
+        number = vals.get("l10n_ve_control_number")
+        if isinstance(number, str):
+            vals = dict(vals, l10n_ve_control_number=number.strip() or False)
+        return vals
+
     @api.model_create_multi
     def create(self, vals_list):
+        vals_list = [self._l10n_ve_strip_control_number(v) for v in vals_list]
         records = super().create(vals_list)
         records._l10n_ve_sync_invoice_date()
         return records
 
     def write(self, vals):
+        vals = self._l10n_ve_strip_control_number(vals)
         res = super().write(vals)
         if "l10n_ve_invoice_date" in vals:
             self._l10n_ve_sync_invoice_date()

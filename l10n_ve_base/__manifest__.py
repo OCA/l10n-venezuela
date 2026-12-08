@@ -1,7 +1,7 @@
 {
     "name": "Venezuela - Base",
     "summary": "Basic Venezuelan fiscal fields on invoices, taxes and partners",
-    "version": "19.0.1.1.0",
+    "version": "19.0.1.2.0",
     "website": "https://github.com/OCA/l10n-venezuela",
     "countries": ["ve"],
     "author": "andyengit, Odoo Community Association (OCA)",
