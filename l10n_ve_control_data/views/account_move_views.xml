@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 BWEALTHICS LLC
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="view_move_form" model="ir.ui.view">
+        <field name="name">account.move.form.l10n.ve.control.data</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="l10n_ve_base.view_move_form" />
+        <field name="arch" type="xml">
+            <!-- The number of both received media comes from the connector,
+                 so it is never typed and never required in the form; the
+                 base view only required it for fiscal machine documents. -->
+            <xpath expr="//field[@name='l10n_ve_control_number']" position="attributes">
+                <attribute
+                    name="readonly"
+                >l10n_ve_control_received or (move_type in ('out_invoice', 'out_refund') and (state == 'posted' or not l10n_ve_journal_emission_medium or l10n_ve_journal_emission_medium in ('digital', 'fiscal_machine')))</attribute>
+                <attribute name="required">False</attribute>
+            </xpath>
+            <xpath expr="//field[@name='l10n_ve_control_number']" position="after">
+                <field
+                    name="l10n_ve_control_received"
+                    readonly="1"
+                    invisible="country_code != 'VE' or move_type not in ('out_invoice', 'out_refund') or (not l10n_ve_control_received and l10n_ve_journal_emission_medium not in ('digital', 'fiscal_machine'))"
+                />
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_invoice_tree" model="ir.ui.view">
+        <field name="name">account.invoice.list.l10n.ve.control.data</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="l10n_ve_base.view_invoice_tree" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='l10n_ve_control_number']" position="attributes">
+                <attribute
+                    name="readonly"
+                >l10n_ve_control_received or (move_type in ('out_invoice', 'out_refund') and (state == 'posted' or not l10n_ve_journal_emission_medium or l10n_ve_journal_emission_medium in ('digital', 'fiscal_machine')))</attribute>
+            </xpath>
+            <xpath expr="//field[@name='l10n_ve_control_number']" position="after">
+                <field name="l10n_ve_control_received" column_invisible="True" />
+            </xpath>
+        </field>
+    </record>
+</odoo>
